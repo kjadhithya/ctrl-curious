@@ -1,0 +1,36 @@
+Ctrl+Curious · Week ahead edition · Monday, 30 November 2026 · Issue 033
+View online: https://ctrl-curious.vercel.app/issues/033
+
+Today, in brief
+YouTube's new Home feed lets you like a video without opening it (https://www.androidauthority.com/youtube-home-feed-redesign-shorts-engagement-buttons-3740986/), and WhatsApp is testing a tab bar with no labels (https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface/). Vlad Milyavsky shows agents keeping a design system current (https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d) while designers make the calls.
+
+Read
+How agents can maintain your design system: https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d
+How I use AI as a solo designer: https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e
+The end of the interface is the beginning of design: https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066
+YouTube's latest mobile redesign lets you like videos without opening them: https://www.androidauthority.com/youtube-home-feed-redesign-shorts-engagement-buttons-3740986/
+WhatsApp tests a cleaner interface and view-once texts: https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface/
+
+Skill of the week
+Triage an AI-built prototype before you redesign it: https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca
+
+Prompt of the week
+Ask your coding agent how one pattern behaves across the product: https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d
+
+This week in design
+Tuesday · Conference · SmashingConf AI 2027 goes live online, on AI-ready design systems, prototyping with AI and designing for trust (9:30 pm IST): https://smashingconf.com/ai-2027-conference
+Tuesday and Thursday · Workshop · Javier Cuello's live workshop on auditing and fixing a design system so both people and AI agents can use it: https://smashingconf.com/online-workshops/workshops/design-systems-legacy-ai-javier-cuello/
+Saturday · Masterclass · A free 90-minute session from UX for AI Bengaluru on where designers fit in AI product development (3 pm IST): https://www.meetup.com/xperiencenowbangalore/events/317626883/
+
+Watch
+Coding is solved: now what do we do?: https://www.youtube.com/watch?v=izuAcwXLDso
+Experiment with SVG and 3D design with the Codex plugin: https://www.youtube.com/watch?v=1u0hTd86_HU
+Connect Omni by ProtoPie: full walkthrough: https://www.youtube.com/watch?v=AioSHhKGthA
+
+Meet up
+UX design and AI: enhancing your creative process (2026-12-03): https://ixdf.org/meetups/ux-design-and-ai-enhancing-your-creative-process-dec-3rd-2026
+UX Design Deep Dive: freii, designing for engagement, not screen time (2026-12-09): https://idz.de/en/events.html
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

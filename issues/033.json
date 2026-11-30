@@ -1,0 +1,153 @@
+{
+  "issue": 33,
+  "date": "2026-11-30",
+  "title": "YouTube adds like buttons to its Home feed, and WhatsApp tests a tab bar without labels",
+  "dek": "Agents that maintain design systems, a solo designer's AI stack, two app redesigns, three videos, the week ahead.",
+  "preheader": "YouTube puts like buttons on feed cards, WhatsApp drops tab labels, and how agents can maintain your design system.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/mon/mon_10.jpg",
+  "hero_alt": "Snow-capped mountains drawn as a bar chart under a radio-button moon",
+  "summary": "YouTube's new Home feed [lets you like a video without opening it](https://www.androidauthority.com/youtube-home-feed-redesign-shorts-engagement-buttons-3740986/), and WhatsApp is [testing a tab bar with no labels](https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface/). Vlad Milyavsky shows [agents keeping a design system current](https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d) while designers make the calls.",
+  "reads": [
+    {
+      "title": "How agents can maintain your design system",
+      "source": "Bootcamp · Vlad Milyavsky",
+      "url": "https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d",
+      "note": "Agents keep a usage registry from code; designers approve the rules and exceptions."
+    },
+    {
+      "title": "How I use AI as a solo designer",
+      "source": "UX Collective · Teisanu Tudor",
+      "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+      "note": "What worked for one B2B designer: Claude Code prototypes, synthesis help, but weak visual directions."
+    },
+    {
+      "title": "The end of the interface is the beginning of design",
+      "source": "UX Collective · Patrizia Bertini",
+      "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
+      "note": "When agents read your screens for users, design's job shifts back to solving problems."
+    },
+    {
+      "title": "YouTube's latest mobile redesign lets you like videos without opening them",
+      "source": "Android Authority",
+      "url": "https://www.androidauthority.com/youtube-home-feed-redesign-shorts-engagement-buttons-3740986/",
+      "note": "Feed cards gain like, comment and save buttons, and Shorts now run edge to edge."
+    },
+    {
+      "title": "WhatsApp tests a cleaner interface and view-once texts",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface/",
+      "note": "An iPhone beta drops the tab bar's text labels and keeps only the icons."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Coding is solved: now what do we do?",
+      "channel": "Lenny's Podcast",
+      "id": "izuAcwXLDso",
+      "note": "Posted Sunday: Simon Willison on how building software changed this year, and what comes next."
+    },
+    {
+      "title": "Experiment with SVG and 3D design with the Codex plugin",
+      "channel": "OpenAI",
+      "id": "1u0hTd86_HU",
+      "note": "Turn a reference image into an editable SVG or 3D model, then edit in plain language."
+    },
+    {
+      "title": "Connect Omni by ProtoPie: full walkthrough",
+      "channel": "ProtoPie",
+      "id": "AioSHhKGthA",
+      "note": "One prompt links AI-built apps, a Figma prototype and real devices for testing."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "UX design and AI: enhancing your creative process",
+      "date": "2026-12-03",
+      "place": "Online",
+      "details": "Thursday · 1:30 am IST (Friday) · IxDF Birmingham · Mudia Imasuen on what to hand to AI and what to keep · free",
+      "url": "https://ixdf.org/meetups/ux-design-and-ai-enhancing-your-creative-process-dec-3rd-2026"
+    },
+    {
+      "name": "UX Design Deep Dive: freii, designing for engagement, not screen time",
+      "date": "2026-12-09",
+      "place": "Online",
+      "details": "Wednesday · 9:30 pm IST · IDZ livestream on Zoom · service design behind a teen digital-habits programme",
+      "url": "https://idz.de/en/events.html"
+    }
+  ],
+  "edition": {
+    "week": [
+      {
+        "when": "Tuesday · Conference",
+        "title": "SmashingConf AI 2027 goes live online, on AI-ready design systems, prototyping with AI and designing for trust (9:30 pm IST)",
+        "url": "https://smashingconf.com/ai-2027-conference"
+      },
+      {
+        "when": "Tuesday and Thursday · Workshop",
+        "title": "Javier Cuello's live workshop on auditing and fixing a design system so both people and AI agents can use it",
+        "url": "https://smashingconf.com/online-workshops/workshops/design-systems-legacy-ai-javier-cuello/"
+      },
+      {
+        "when": "Saturday · Masterclass",
+        "title": "A free 90-minute session from UX for AI Bengaluru on where designers fit in AI product development (3 pm IST)",
+        "url": "https://www.meetup.com/xperiencenowbangalore/events/317626883/"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "skill",
+        "title": "Triage an AI-built prototype before you redesign it",
+        "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca",
+        "intro": "Kosala Liyanage's team got a vibe-coded app with hundreds of screens and treated it as a product recovery.",
+        "steps": [
+          "Freeze one baseline branch; new ideas go to a backlog.",
+          "Rebuild the requirement: users, goals, workflows, rules and scope.",
+          "Audit tasks first, then sort every screen: retain, refine, redesign or remove."
+        ],
+        "take": "Let the agent inventory routes and screens, but verify each finding yourself.",
+        "links": [
+          {
+            "title": "Surviving the AI-built prototype, part 1",
+            "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca",
+            "source": "Bootcamp",
+            "anchor": "treated it as a product recovery"
+          }
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Ask your coding agent how one pattern behaves across the product",
+        "url": "https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d",
+        "intro": "Vlad Milyavsky starts design-system work by having an agent map how existing screens already handle one situation.",
+        "tool": "Claude Code, Cursor or any agent with repo access",
+        "code": "You have read access to this codebase.\nPattern: [e.g. bulk editing several records]\nSituation: [e.g. some updates fail]\n\n1. Find every workflow that uses this pattern. Link each to its files.\n2. For each, describe what happens in the situation, in one line. Call this its treatment.\n3. Group workflows by treatment and note which components each uses.\n4. Flag treatments that look like leftovers from older code, and say why.\n5. List questions a designer must answer before one treatment becomes the rule.\n\nDo not change any code. Mark anything you are unsure of.",
+        "code_note": "Bring the report to a design review, approve one rule and its exceptions, then save it in a rules file.",
+        "columns": [
+          {
+            "label": "Use it for",
+            "items": [
+              "Choosing a standard before building a new screen",
+              "Planning a rollout of an approved change"
+            ]
+          },
+          {
+            "label": "Not for",
+            "items": [
+              "Letting the agent pick the rule itself",
+              "Checks a linter can already enforce"
+            ]
+          }
+        ],
+        "take": "His tests were one run per setup, so treat speed claims as unproven.",
+        "links": [
+          {
+            "title": "How agents can maintain your design system",
+            "url": "https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d",
+            "source": "Bootcamp",
+            "anchor": "map how existing screens already handle one situation"
+          }
+        ]
+      }
+    ]
+  }
+}

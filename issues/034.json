@@ -1,0 +1,121 @@
+{
+  "issue": 34,
+  "date": "2026-12-01",
+  "title": "Framer's agent gets design controls, Figma shares skills by workspace",
+  "dek": "Cheaper AI prototypes, expired AI findings, YouTube's glass pills, Figma Motion springs and two online events.",
+  "preheader": "Framer's agent now puts real property controls in the chat, and Figma Motion springs, explained.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/tue/tue_04.jpg",
+  "hero_alt": "A code editor at night, code as coloured bars and a blinking cursor",
+  "summary": "Framer's agent now [hands you real design controls inside the chat](https://www.framer.com/updates/agents-design-controls), and Figma lets teams [publish agent skills to one workspace](https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace). Matt Jedraszczyk shows how [a coded component library cut Claude's prototyping tokens](https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f), while Jakob Nielsen warns that [many famous AI findings have expired](https://www.uxtigers.com/post/ux-roundup-20261130).",
+  "reads": [
+    {
+      "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
+      "source": "UX Collective",
+      "url": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+      "note": "Have Claude assemble prototypes from your own coded components instead of styling from scratch."
+    },
+    {
+      "title": "UX roundup: AI findings outdated",
+      "source": "UX Tigers",
+      "url": "https://www.uxtigers.com/post/ux-roundup-20261130",
+      "note": "Date your beliefs about AI: a Stanford retest found 44% of famous findings expired."
+    },
+    {
+      "title": "Publish templates and skills to a workspace",
+      "source": "Figma release notes",
+      "url": "https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace",
+      "note": "Agent skills and templates can now be shared with one workspace, not the whole org."
+    },
+    {
+      "title": "YouTube on mobile adds glassy pill navigation buttons",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/11/30/youtube-on-mobile-adds-glassy-pill-navigation-buttons/",
+      "note": "The selected feed tab now sits in a translucent glass pill, replacing solid chips."
+    },
+    {
+      "title": "SpaceX gives Cursor a new name and faster interface",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+      "note": "Cursor is now Grok Build, with a rebuilt, faster Agents Window in open beta."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Designing for neurodiversity: neuro-inclusive form patterns",
+      "channel": "Into Design Systems",
+      "id": "SfyTX9YHFNU",
+      "note": "A blind accessibility consultant tests a job form live, then the neuro-inclusive fix."
+    },
+    {
+      "title": "How Figma's motion team launched 3D transform in the canvas",
+      "channel": "Figma",
+      "id": "3WvRF5yn47k",
+      "note": "Figma's motion director shows a launch video built on canvas, a primer for today's Motion workflow."
+    },
+    {
+      "title": "The future of UI is video, with Alejandro Matamala Ortiz of Runway",
+      "channel": "Double Diamond",
+      "id": "xeHmhhadE5U",
+      "note": "Runway's co-founder demos interfaces generated as real-time video, and where brand systems fit."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "When the designer owns the outcome",
+      "date": "2026-12-08",
+      "place": "Online",
+      "details": "Tuesday · 8:30 pm IST · Extended Pack Collective on Zoom · talk and Q&A with Blair Hasty · request to join",
+      "url": "https://luma.com/blairhasty"
+    },
+    {
+      "name": "What drives product decisions in Denmark? EDL presents the 2026 report",
+      "date": "2026-12-10",
+      "place": "Online",
+      "details": "Thursday · 10 pm IST · IxDF on Zoom · research on how B2B SaaS teams decide · free",
+      "url": "https://ixdf.org/meetups/what-drives-product-decisions-in-denmark-edl-presents-the-2026-report-dec-10th-2026"
+    }
+  ],
+  "edition": {
+    "tool": {
+      "name": "Framer Agent design controls",
+      "url": "https://www.framer.com/updates/agents-design-controls",
+      "what": "Ask Framer's Agent for a visual change and it now shows the real Properties panel controls inside the chat. It is best for fine-tuning spacing, colour, type and shadows, or building one custom control that adjusts many layers at once.",
+      "meta": "Built into Framer's Agent · released 30 November"
+    },
+    "learn": [
+      {
+        "kind": "tool",
+        "title": "Figma Motion: springs you can save, then export to Lottie",
+        "url": "https://forum.figma.com/product-updates-3/new-figma-motion-updates-physics-based-springs-style-and-lottie-export-previews-59976",
+        "intro": "Figma Motion now has physics-based springs, reusable easing and a Lottie export preview.",
+        "steps": [
+          "Select an animation, open Easing, pick Custom spring, then Physics.",
+          "Tune mass, stiffness and damping to match iOS or Android.",
+          "Save the spring as an easing variable so linked animations update.",
+          "Export from the Animated tab as Lottie or dotLottie after previewing."
+        ],
+        "take": "Motion is in open beta, and big exports need a paid plan. Shaders, angular gradients and video don't survive Lottie export.",
+        "links": [
+          {
+            "title": "New Figma Motion updates: physics based springs, style and Lottie export previews",
+            "url": "https://forum.figma.com/product-updates-3/new-figma-motion-updates-physics-based-springs-style-and-lottie-export-previews-59976",
+            "source": "Figma Forum",
+            "anchor": "physics-based springs"
+          },
+          {
+            "title": "Adjust an animation's easing",
+            "url": "https://help.figma.com/hc/en-us/articles/41414048690839",
+            "source": "Figma Help Center",
+            "anchor": "pick Custom spring, then Physics"
+          },
+          {
+            "title": "Export animations from Figma",
+            "url": "https://help.figma.com/hc/en-us/articles/41307983648407",
+            "source": "Figma Help Center",
+            "anchor": "Lottie or dotLottie"
+          }
+        ]
+      }
+    ]
+  }
+}

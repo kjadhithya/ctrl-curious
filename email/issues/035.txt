@@ -1,0 +1,35 @@
+Ctrl+Curious · Type edition · Wednesday, 2 December 2026 · Issue 035
+View online: https://ctrl-curious.vercel.app/issues/035
+
+Today, in brief
+A 483-screen study finds AI models draw 2021 Android and pre-Liquid Glass iOS (https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a) unless you name current components. Google is regrouping Messages settings with icons and previews (https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/). Today's brief: CSS can now trim text boxes to the letters (https://www.carmenansio.com/articles/text-box-trim/), so spacing matches Figma.
+
+Read
+Do AI models design apps that look native?: https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a
+Charting media literacy: on color, contrast and how few are few barriers: https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9
+Real time first person user interfaces: https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces
+Google Messages settings getting complete redesign: https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/
+Pantone names Aqua Splash its Colour of the Year for 2027: https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/
+
+Steal this
+Button Sounds: 50+ multi-sampled clicks for your prototypes: https://buttons.joshwcomeau.com/
+
+10-minute brief
+Text-box trim: spacing measured from the letters: https://www.carmenansio.com/articles/text-box-trim/
+
+Typeface spotlight
+Pangea Mono: https://fontwerk.com/en/fonts/pangea-mono-collection
+
+Watch
+Jared Erondu: what makes a great early stage designer: https://www.youtube.com/watch?v=esrR9u_p3PI
+Think you know AI design?: https://www.youtube.com/watch?v=YnBR4J_M0PM
+Dashboards of our discontent: https://www.youtube.com/watch?v=Wv07zvMvHFk
+
+Meet up
+When the designer owns the outcome (2026-12-08): https://luma.com/blairhasty
+What drives product decisions in Denmark? EDL presents the 2026 report (2026-12-10): https://ixdf.org/meetups/what-drives-product-decisions-in-denmark-edl-presents-the-2026-report-dec-10th-2026
+Design unwrapped: reflections on 2026 and signals for 2027 (2026-12-16): https://ixdf.org/meetups/design-unwrapped-reflections-on-2026-and-signals-for-2027-dec-16th-2026
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

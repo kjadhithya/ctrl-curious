@@ -1,0 +1,170 @@
+{
+  "issue": 35,
+  "date": "2026-12-02",
+  "title": "AI mockups draw dated native, and Google regroups Messages settings",
+  "dek": "Dated AI mockups, accessible chart colour, Messages settings, Pangea Mono, free button sounds, text-box trim and three events.",
+  "preheader": "Six AI models drew native apps from a few years ago. What to name in your prompt instead.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/wed/wed_02.jpg",
+  "hero_alt": "Ww in DM Serif Display filled with wave stripes, a wine sun behind",
+  "summary": "A 483-screen study finds AI models [draw 2021 Android and pre-Liquid Glass iOS](https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a) unless you name current components. Google is [regrouping Messages settings with icons and previews](https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/). Today's brief: CSS can now [trim text boxes to the letters](https://www.carmenansio.com/articles/text-box-trim/), so spacing matches Figma.",
+  "reads": [
+    {
+      "title": "Do AI models design apps that look native?",
+      "source": "UX Collective · Mathieu Poli",
+      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
+      "note": "Naming iPhone or Android gets dated native; name each current component instead."
+    },
+    {
+      "title": "Charting media literacy: on color, contrast and how few are few barriers",
+      "source": "UX Collective · Eugênia Zanchet",
+      "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9",
+      "note": "A WCAG audit of real report charts, then fixes: ordered shades, shapes and position."
+    },
+    {
+      "title": "Real time first person user interfaces",
+      "source": "LukeW · Luke Wroblewski",
+      "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+      "note": "Tesla now renders the road live and lets you tap it: first-person UI grows up."
+    },
+    {
+      "title": "Google Messages settings getting complete redesign",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/",
+      "note": "One long list becomes six groups with icons, previews and inline toggles."
+    },
+    {
+      "title": "Pantone names Aqua Splash its Colour of the Year for 2027",
+      "source": "Creative Boom",
+      "url": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/",
+      "note": "After two neutral years, a blue-green; test it against your contrast tokens first."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Jared Erondu: what makes a great early stage designer",
+      "channel": "Dive Club",
+      "id": "esrR9u_p3PI",
+      "note": "Out yesterday: Lattice's first designer on the designer archetypes a young startup needs."
+    },
+    {
+      "title": "Think you know AI design?",
+      "channel": "Syntax",
+      "id": "YnBR4J_M0PM",
+      "note": "Three developers hunt for the tells of AI-made designs, a companion to today's native study."
+    },
+    {
+      "title": "Dashboards of our discontent",
+      "channel": "VizChitra",
+      "id": "Wv07zvMvHFk",
+      "note": "From Bengaluru's VizChitra: why public dashboards inherit BI habits like the big number."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "When the designer owns the outcome",
+      "date": "2026-12-08",
+      "place": "Online",
+      "details": "Tuesday · 8:30 pm IST · Extended Pack Collective on Zoom · talk with Blair Hasty · request to join",
+      "url": "https://luma.com/blairhasty"
+    },
+    {
+      "name": "What drives product decisions in Denmark? EDL presents the 2026 report",
+      "date": "2026-12-10",
+      "place": "Online",
+      "details": "Thursday · 10 pm IST · IxDF on Zoom · research on how B2B SaaS teams decide · free",
+      "url": "https://ixdf.org/meetups/what-drives-product-decisions-in-denmark-edl-presents-the-2026-report-dec-10th-2026"
+    },
+    {
+      "name": "Design unwrapped: reflections on 2026 and signals for 2027",
+      "date": "2026-12-16",
+      "place": "Online",
+      "details": "Wednesday · 11 pm IST · IxDF London · relaxed end-of-year community session · free",
+      "url": "https://ixdf.org/meetups/design-unwrapped-reflections-on-2026-and-signals-for-2027-dec-16th-2026"
+    }
+  ],
+  "edition": {
+    "typeface": {
+      "name": "Pangea Mono",
+      "url": "https://fontwerk.com/en/fonts/pangea-mono-collection",
+      "by": "Christoph Koeberlin, Fontwerk",
+      "get": "Fontwerk (paid, free trial)",
+      "pair": "Set interface text in its proportional sibling Pangea, and code or data in Pangea Mono.",
+      "good_for": "Code, tables, data labels, technical UI",
+      "note": "A monospace in two optical sizes, released 24 November: dense Pangea Mono and airier Pangea Mono Text."
+    },
+    "learn": [
+      {
+        "kind": "steal",
+        "title": "Button Sounds: 50+ multi-sampled clicks for your prototypes",
+        "url": "https://buttons.joshwcomeau.com/",
+        "intro": "Josh W. Comeau recorded 50+ clicks and toggles, with several takes each, so repeats never sound robotic.",
+        "file": "button-sounds.js",
+        "code": "// npm install button-sounds\nimport { wireUp } from 'button-sounds';\n\nconst button = document.querySelector('[your button selector]');\n\n// pick a sound name from the playground, e.g. hi75-soft\nwireUp(button, '[sound name]', {\n  pitchVariation: 0.1,\n});",
+        "code_note": "Audition sounds in the playground first, then wire one into a coded prototype with npm install button-sounds.",
+        "meta": "Free · from Josh W. Comeau",
+        "take": "Keep sound opt-in, and save it for actions that should feel physical, like a toggle.",
+        "links": [
+          {
+            "title": "Button Sounds",
+            "url": "https://buttons.joshwcomeau.com/",
+            "source": "Josh W. Comeau",
+            "anchor": "recorded 50+ clicks and toggles"
+          },
+          {
+            "title": "button-sounds",
+            "url": "https://www.npmjs.com/package/button-sounds",
+            "source": "npm",
+            "anchor": "npm install button-sounds"
+          }
+        ]
+      },
+      {
+        "kind": "brief",
+        "title": "Text-box trim: spacing measured from the letters",
+        "url": "https://www.carmenansio.com/articles/text-box-trim/",
+        "intro": "CSS can now cut the invisible space above capitals and below the baseline, in all three major browser engines.",
+        "define": "text-box trims a text element to its cap height and baseline, so padding and gaps start at the ink.",
+        "examples_label": "Where you'll meet it",
+        "examples": [
+          {
+            "name": "Carmen Ansio's proofs",
+            "text": "Live demos show an 8px gap token measuring about 20px between lines until trimmed.",
+            "url": "https://www.carmenansio.com/articles/text-box-trim/"
+          },
+          {
+            "name": "Figma's vertical trim",
+            "text": "Cap height to baseline in Figma already measures from the letters; now code can too.",
+            "url": "https://bejamas.com/insights/design-systems/everything-you-need-to-know-about-figma-s-vertical-trim-feature"
+          },
+          {
+            "name": "Browser support",
+            "text": "Chrome 133, Safari 18.2 and Firefox 154 support it; older browsers just ignore it.",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-box-trim"
+          }
+        ],
+        "tips": [
+          "Trim buttons, badges and headings with cap alphabetic.",
+          "Use ex alphabetic for all-lowercase labels.",
+          "Turn on vertical trim in Figma so file and code match.",
+          "Check each brand font with a trimmed capital H first."
+        ],
+        "why": "Trimmed on both sides, a spacing token means the same in Figma and the browser, whatever the brand font.",
+        "take": "The tips follow Carmen Ansio's article; keep any old per-font padding as an @supports fallback.",
+        "links": [
+          {
+            "title": "CSS text-box-trim: remove space above and below text",
+            "url": "https://www.carmenansio.com/articles/text-box-trim/",
+            "source": "Carmen Ansio",
+            "anchor": "cut the invisible space above capitals"
+          },
+          {
+            "title": "text-box-trim",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-box-trim",
+            "source": "MDN",
+            "anchor": "all three major browser engines"
+          }
+        ]
+      }
+    ]
+  }
+}

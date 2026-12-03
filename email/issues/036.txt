@@ -1,0 +1,35 @@
+Ctrl+Curious · Case study edition · Thursday, 3 December 2026 · Issue 036
+View online: https://ctrl-curious.vercel.app/issues/036
+
+Today, in brief
+Google explains its biggest design overhaul in a decade (https://design.google/library/google-ai-era-visual-identity), using glow to show when AI is helping. ChatGPT now lets people pin features to its tab bar (https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/), while Translate drops wallpaper colours for a fixed blue (https://9to5google.com/2026/12/01/google-translate-redesign-icon/).
+
+Read
+UX research: the state of the craft at the end of 2026: https://www.thevoiceofuser.com/ux-research-the-state-of-the-craft-at-the-end-of-2026/
+Building a personal cross-browser testing checklist from hard-won mistakes: https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/
+ChatGPT's iPhone app moves to Home and More tabs you can pin to: https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/
+Google Translate moves to a floating bottom bar and a fixed blue accent: https://9to5google.com/2026/12/01/google-translate-redesign-icon/
+UX job market update for November 2026: https://www.academyux.com/ux-job-market-hot-or-not
+
+How they work
+Paul Jun turns Ramp's best brand work into agent skills: https://x.com/PaulJun_/status/2122714711095468195
+
+Decision toolkit
+Follow the user's dynamic colour, or hold a fixed accent?: https://9to5google.com/2026/12/01/google-translate-redesign-icon/
+
+Case study
+Designing Google for the AI era: https://design.google/library/google-ai-era-visual-identity
+
+Watch
+Rasmus Andersson: simplicity, not ease: https://www.youtube.com/watch?v=Fwd86UbuZTE
+View Source: early look at Webflow's next-gen agentic CMS: https://www.youtube.com/watch?v=mZBW7hyPd58
+Animate with Jitter AI: https://www.youtube.com/watch?v=cGstKaaeQYo
+
+Meet up
+Design School S8: taking your design process deeper with AI (2026-12-04): https://allevents.in/bengaluru/design-school-s8-taking-your-design-process-deeper-with-ai/4700031181449035
+Effect sizes in UX research: what is your action threshold? (2026-12-08): https://www.meetup.com/ux-research-meetups/events/317513193/
+A UX portfolio roast with founder and UX coach John Isaac (2026-12-11): https://ixdf.org/meetups/a-ux-portfolio-roast-with-founder-and-ux-coach-john-isaac-dec-10th-2026
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

@@ -1,0 +1,169 @@
+{
+  "issue": 36,
+  "date": "2026-12-03",
+  "title": "Google redesigns its identity around AI energy, and ChatGPT lets users pin tabs",
+  "dek": "Google's AI-era identity, ChatGPT and Translate navigation, research's split, Ramp's brand system, dynamic colour, three events.",
+  "preheader": "Google rebuilt its colours and icons for AI, and ChatGPT lets people choose their own tab bar.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/thu/thu_01.jpg",
+  "hero_alt": "Three clusters of sticky notes on a dotted board, each under a circle label",
+  "summary": "Google explains [its biggest design overhaul in a decade](https://design.google/library/google-ai-era-visual-identity), using glow to show when AI is helping. ChatGPT now lets people [pin features to its tab bar](https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/), while Translate [drops wallpaper colours for a fixed blue](https://9to5google.com/2026/12/01/google-translate-redesign-icon/).",
+  "reads": [
+    {
+      "title": "UX research: the state of the craft at the end of 2026",
+      "source": "The Voice of User · Constantine Papas",
+      "url": "https://www.thevoiceofuser.com/ux-research-the-state-of-the-craft-at-the-end-of-2026/",
+      "note": "Research is splitting in two, and he argues for researchers who bring technical skills."
+    },
+    {
+      "title": "Building a personal cross-browser testing checklist from hard-won mistakes",
+      "source": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "note": "Turn your team's shipped bugs into checks that design review can catch early."
+    },
+    {
+      "title": "ChatGPT's iPhone app moves to Home and More tabs you can pin to",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/",
+      "note": "Press and hold a feature to pin it, a way to tame crowded AI apps."
+    },
+    {
+      "title": "Google Translate moves to a floating bottom bar and a fixed blue accent",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/01/google-translate-redesign-icon/",
+      "note": "History moves from a hidden swipe to a visible tap, and Dynamic Color goes."
+    },
+    {
+      "title": "UX job market update for November 2026",
+      "source": "Academy UX",
+      "url": "https://www.academyux.com/ux-job-market-hot-or-not",
+      "note": "Product design postings fell by over a quarter in November."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Rasmus Andersson: simplicity, not ease",
+      "channel": "First of Kind",
+      "id": "Fwd86UbuZTE",
+      "note": "Figma's founding designer on what is still worth making by hand."
+    },
+    {
+      "title": "View Source: early look at Webflow's next-gen agentic CMS",
+      "channel": "Webflow",
+      "id": "mZBW7hyPd58",
+      "note": "Out this week: content moves into the CMS while another builder designs it."
+    },
+    {
+      "title": "Animate with Jitter AI",
+      "channel": "Jitter",
+      "id": "cGstKaaeQYo",
+      "note": "A walkthrough of exploring motion directions with AI while keeping full control."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Design School S8: taking your design process deeper with AI",
+      "date": "2026-12-04",
+      "place": "Bengaluru",
+      "details": "Friday · Design School by AI Learn Circle · Razorpay's Sudarshan Srinivas · 7:15 to 8:45pm",
+      "url": "https://allevents.in/bengaluru/design-school-s8-taking-your-design-process-deeper-with-ai/4700031181449035"
+    },
+    {
+      "name": "Effect sizes in UX research: what is your action threshold?",
+      "date": "2026-12-08",
+      "place": "Online",
+      "details": "Tuesday · UX Research Meetups · Carl Pearson · 10:30pm IST",
+      "url": "https://www.meetup.com/ux-research-meetups/events/317513193/"
+    },
+    {
+      "name": "A UX portfolio roast with founder and UX coach John Isaac",
+      "date": "2026-12-11",
+      "place": "Online",
+      "details": "Friday · IxDF Denver · 5:30 to 7am IST",
+      "url": "https://ixdf.org/meetups/a-ux-portfolio-roast-with-founder-and-ux-coach-john-isaac-dec-10th-2026"
+    }
+  ],
+  "edition": {
+    "case": {
+      "title": "Designing Google for the AI era",
+      "url": "https://design.google/library/google-ai-era-visual-identity",
+      "studio": "Google Design, Material and Creative Lab",
+      "client": "Google",
+      "note": "Google needed familiar apps to show new AI work, so one energy metaphor glows only when help is useful."
+    },
+    "learn": [
+      {
+        "kind": "people",
+        "title": "Paul Jun turns Ramp's best brand work into agent skills",
+        "url": "https://x.com/PaulJun_/status/2122714711095468195",
+        "person": {
+          "name": "Paul Jun",
+          "role": "Leads brand and creative at Ramp",
+          "initials": "PJ"
+        },
+        "intro": "Ramp's brand lead built an internal tool so anyone can make on-brand assets safely.",
+        "steps": [
+          "Back every agent skill with top-rated Figma examples.",
+          "Keep hand-crafted work with designers, then feed it back in.",
+          "Fill a missing skill with a new example within two days."
+        ],
+        "source_line": "From Paul Jun's essay on X · our takeaways",
+        "take": "Start with automated checks for missing fonts and overflowing copy.",
+        "links": [
+          {
+            "title": "Paul Jun on Ramp's brand infrastructure",
+            "url": "https://x.com/PaulJun_/status/2122714711095468195",
+            "source": "Paul Jun on X",
+            "anchor": "built an internal tool"
+          }
+        ]
+      },
+      {
+        "kind": "decision",
+        "title": "Follow the user's dynamic colour, or hold a fixed accent?",
+        "url": "https://9to5google.com/2026/12/01/google-translate-redesign-icon/",
+        "intro": "Google Translate just dropped wallpaper-based colour for its own blue, while Google designs icons to survive without colour.",
+        "columns": [
+          {
+            "label": "Follow dynamic colour when",
+            "items": [
+              "Your app should feel part of the system",
+              "Content, not colour, carries the meaning",
+              "Shapes and icons stay clear in any palette"
+            ]
+          },
+          {
+            "label": "Hold a fixed accent when",
+            "items": [
+              "Colour marks state, like the current tab",
+              "Brand recognition matters across platforms",
+              "Some wallpaper palettes break your contrast"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "name": "Google Translate",
+            "text": "Its redesign swaps Dynamic Color for a fixed blue, even on the tab indicator.",
+            "url": "https://9to5google.com/2026/12/01/google-translate-redesign-icon/"
+          }
+        ],
+        "rule": "If your UI still reads in greyscale, let the system choose the colour.",
+        "take": "The columns are our reading; neither source states them as rules.",
+        "links": [
+          {
+            "title": "Google Translate rolling out floating bottom bar redesign",
+            "url": "https://9to5google.com/2026/12/01/google-translate-redesign-icon/",
+            "source": "9to5Google",
+            "anchor": "dropped wallpaper-based colour"
+          },
+          {
+            "title": "Designing Google for the AI era",
+            "url": "https://design.google/library/google-ai-era-visual-identity",
+            "source": "Google Design",
+            "anchor": "designs icons to survive without colour"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "issue": 37,
+  "date": "2026-12-04",
+  "title": "Figma's canvas opens in ChatGPT, and Material 3 Expressive goes stable",
+  "dek": "Figma in ChatGPT, Framer's agent comments, cutting AI screens, briefer exec updates, five weekend videos, three events.",
+  "preheader": "Figma's canvas lands in ChatGPT, a case for cutting AI-made screens, and five videos for the weekend.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/fri/fri_06.jpg",
+  "hero_alt": "A pixel calendar page with the weekend lit up",
+  "summary": "Figma's [live canvas now opens inside ChatGPT](https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT), where teams edit together. Framer lets you [hand any comment to its agent](https://www.framer.com/updates/agent-friendly-comments). And Google makes [Material 3 Expressive stable while retiring Material 2](https://www.androidheadlines.com/2026/12/compose-material-3-expressive-stable-material-2-deprecated.html).",
+  "reads": [
+    {"title": "Figma Design in ChatGPT", "source": "Figma", "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT", "note": "Teams can edit a shared Figma file inside ChatGPT, with the Figma agent drawing frames."},
+    {"title": "Agent-friendly comments", "source": "Framer", "url": "https://www.framer.com/updates/agent-friendly-comments", "note": "Any comment can now go straight to Framer's agent, and comments follow merged branches."},
+    {"title": "Material 3 Expressive is stable, and Material 2 is retired", "source": "Android Headlines", "url": "https://www.androidheadlines.com/2026/12/compose-material-3-expressive-stable-material-2-deprecated.html", "note": "Floating toolbars and split buttons are stable in Compose, so plan your move off Material 2."},
+    {"title": "The discipline of deletion", "source": "Gabriel Valdivia", "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion", "note": "When AI makes screens nearly free, the skill is cutting: justify every element that stays."},
+    {"title": "Be brief, be brilliant, be gone", "source": "Lenny's Newsletter · Yue Zhao", "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone", "note": "Tell executives what changed, why it matters and what you need, in thirty seconds."}
+  ],
+  "watch": [
+    {"title": "Opening panel: design's unfinished business", "channel": "DesignX", "id": "mM6hjU1FFn8", "note": "Gusto and TD Bank design leaders open this year's summit on what design must fix."},
+    {"title": "The Figma canvas is now in ChatGPT", "channel": "Figma", "id": "nN06-Rq774Y", "note": "A one-minute look at this week's launch: the live Figma canvas inside ChatGPT."},
+    {"title": "Tools and craft with tldraw, Fin and Cleo", "channel": "Mostly Working", "id": "cHgyeUSBoV8", "note": "tldraw's Steve Ruiz and design leads from Fin and Cleo on craft as tools change."},
+    {"title": "Mock data for AI prototypes", "channel": "NNgroup", "id": "qm0_Rdf_UrU", "note": "Seven ways to prompt AI for realistic mock data, so prototype tests get honest feedback."},
+    {"title": "Penpot 2.20: AI agents in your dashboard and workspace", "channel": "Penpot", "id": "-HSUM6l9hoc", "note": "This week's release lets an AI agent work across a whole Penpot workspace at once."}
+  ],
+  "meetups": [
+    {"name": "Design School S10: designing for consumer trust in India", "date": "2026-12-05", "place": "Bengaluru", "details": "Saturday · 3pm · Rahul Srivastava, ex-Flipkart and Meesho · free, host approval", "url": "https://lu.ma/7p1pq2tk"},
+    {"name": "Don't make me prompt! Designing AI experiences people trust", "date": "2026-12-09", "place": "Online", "details": "Wednesday · UXPA International · Christian Kuhn on the six HAX principles · 10:30pm IST", "url": "https://uxpa.org/upcoming-webinars/"},
+    {"name": "UX strategy masterclass", "date": "2026-12-11", "place": "Online", "details": "Fri 11, Mon 14 and Tue 15 Dec · Smashing workshop with Vitaly Friedman · 10:30pm IST · paid", "url": "https://smashingconf.com/online-workshops/workshops/vitaly-friedman-ux-strategy/"}
+  ],
+  "edition": {
+    "shelf": [
+      {"title": "Geometric gig posters built from clock faces, tickets and everyday objects", "credit": "Estefan Richter, via It's Nice That", "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226"},
+      {"title": "An illustration agency site you can search by your brand's colours", "credit": "Mister Studio, for Handsome Frank", "url": "https://www.creativeboom.com/news/new-handsome-frank-website/"},
+      {"title": "A haptic tap when you drag a chat, and the next chat selected after you archive one", "credit": "Raycast 2.14", "url": "https://www.raycast.com/changelog/macos/2-14"}
+    ],
+    "learn": [
+      {
+        "kind": "install",
+        "title": "Dashboard Design makes your coding agent plan a dashboard before drawing it",
+        "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+        "intro": "Otabek Abdiraimov's free Dashboard Design skill reached version 2.3 on 3 December, adding motion rules.",
+        "skill": {"name": "Dashboard Design", "by": "Otabek Abdiraimov", "cost": "Free, MIT licence"},
+        "changes": [
+          "Names the one question a screen answers before any layout.",
+          "Keeps numbers honest: rounded axes, bars instead of gauges.",
+          "Uses warm colour only where something is actually wrong.",
+          "Screenshots three widths and audits the words before calling it done."
+        ],
+        "install": [
+          {"where": "Claude Code", "how": "Add the maker's plugin marketplace, then install the plugin.", "code": "/plugin marketplace add abdiraimov-otabek/dashboard-design-skill\n/plugin install dashboard-design@dashboard-design-skill"},
+          {"where": "other agents, such as Cursor, Codex and Copilot", "how": "Run the maker's one-line install and pick your agents.", "code": "npx skills add abdiraimov-otabek/dashboard-design-skill -g"}
+        ],
+        "try": "Share a dashboard screenshot and ask whether it is a good design.",
+        "take": "It covers React with Tailwind and SwiftUI, so try it on your next admin screen.",
+        "links": [
+          {"title": "Dashboard Design on GitHub", "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill", "source": "GitHub", "anchor": "free Dashboard Design skill"}
+        ]
+      }
+    ]
+  }
+}

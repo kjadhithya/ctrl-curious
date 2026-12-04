@@ -1,0 +1,36 @@
+Ctrl+Curious · Weekend edition · Friday, 4 December 2026 · Issue 037
+View online: https://ctrl-curious.vercel.app/issues/037
+
+Today, in brief
+Figma's live canvas now opens inside ChatGPT (https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT), where teams edit together. Framer lets you hand any comment to its agent (https://www.framer.com/updates/agent-friendly-comments). And Google makes Material 3 Expressive stable while retiring Material 2 (https://www.androidheadlines.com/2026/12/compose-material-3-expressive-stable-material-2-deprecated.html).
+
+Read
+Figma Design in ChatGPT: https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT
+Agent-friendly comments: https://www.framer.com/updates/agent-friendly-comments
+Material 3 Expressive is stable, and Material 2 is retired: https://www.androidheadlines.com/2026/12/compose-material-3-expressive-stable-material-2-deprecated.html
+The discipline of deletion: https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion
+Be brief, be brilliant, be gone: https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone
+
+Power-up
+Dashboard Design makes your coding agent plan a dashboard before drawing it: https://github.com/abdiraimov-otabek/dashboard-design-skill
+
+Inspiration shelf
+Geometric gig posters built from clock faces, tickets and everyday objects (Estefan Richter, via It's Nice That): https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226
+An illustration agency site you can search by your brand's colours (Mister Studio, for Handsome Frank): https://www.creativeboom.com/news/new-handsome-frank-website/
+A haptic tap when you drag a chat, and the next chat selected after you archive one (Raycast 2.14): https://www.raycast.com/changelog/macos/2-14
+
+Weekend watchlist
+Opening panel: design's unfinished business: https://www.youtube.com/watch?v=mM6hjU1FFn8
+The Figma canvas is now in ChatGPT: https://www.youtube.com/watch?v=nN06-Rq774Y
+Tools and craft with tldraw, Fin and Cleo: https://www.youtube.com/watch?v=cHgyeUSBoV8
+Mock data for AI prototypes: https://www.youtube.com/watch?v=qm0_Rdf_UrU
+Penpot 2.20: AI agents in your dashboard and workspace: https://www.youtube.com/watch?v=-HSUM6l9hoc
+
+Meet up
+Design School S10: designing for consumer trust in India (2026-12-05): https://lu.ma/7p1pq2tk
+Don't make me prompt! Designing AI experiences people trust (2026-12-09): https://uxpa.org/upcoming-webinars/
+UX strategy masterclass (2026-12-11): https://smashingconf.com/online-workshops/workshops/vitaly-friedman-ux-strategy/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

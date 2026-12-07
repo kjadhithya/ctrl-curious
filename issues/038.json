@@ -1,0 +1,153 @@
+{
+  "issue": 38,
+  "date": "2026-12-07",
+  "title": "Figma's agent takes video references, and Claude tests a new sidebar",
+  "dek": "Interview rules from real sessions, a docs test, Android 18's font swap, three videos and the week ahead.",
+  "preheader": "Figma's agent watches your clips, Claude regroups its sidebar, and Android 18 lets phone makers swap the system font.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/mon/mon_07.jpg",
+  "hero_alt": "A big leaf whose veins are a layout grid, measured with guides",
+  "summary": "Figma's agent now [takes video clips as references](https://www.figma.com/release-notes/), and Claude is testing [a sidebar with custom sections](https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/). Android 18 lets phone makers [replace the system font](https://developer.android.com/about/versions/18/blog-beta1), so fixed-height text will break.",
+  "reads": [
+    {
+      "title": "Stick to the script, chase the story: 15 new guidelines from real UX interviews",
+      "source": "UX Tigers · Jakob Nielsen",
+      "url": "https://www.uxtigers.com/post/ux-roundup-20261204",
+      "note": "Never reword your prepared questions, but improvise freely to follow a story."
+    },
+    {
+      "title": "How to tell whether your design system documentation works",
+      "source": "zeroheight · Nathania Gilson",
+      "url": "https://zeroheight.com/blog/how-to-tell-whether-your-design-system-documentation-works/",
+      "note": "Tag the next ten questions you get to see what your docs fail at."
+    },
+    {
+      "title": "Attach videos to the Figma agent",
+      "source": "Figma release notes",
+      "url": "https://www.figma.com/release-notes/",
+      "note": "Drop an MP4 into an agent chat as a reference for a design or motion."
+    },
+    {
+      "title": "Anthropic rolling out a new look for Claude on the web",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/",
+      "note": "Recents shrinks, older chats move to a Library, and users group chats into sections."
+    },
+    {
+      "title": "The first beta of Android 18",
+      "source": "Android Developers",
+      "url": "https://developer.android.com/about/versions/18/blog-beta1",
+      "note": "Phone makers can swap the system font, so stop sizing text boxes around Roboto."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Redesign a website with ChatGPT: Webflow tutorial",
+      "channel": "Webflow",
+      "id": "FLqiRrZ8o-Y",
+      "note": "From a redesign brief in ChatGPT to a consistent Webflow build through MCP."
+    },
+    {
+      "title": "From reference photos to a clickable lunar camera: interactive 3D with Spline AI",
+      "channel": "Spline",
+      "id": "Svf0QTHrWfo",
+      "note": "Like Figma's video references, Spline's agent builds an interactive model from photos."
+    },
+    {
+      "title": "Designing for intimacy and self discovery at Feeld",
+      "channel": "Hatch Conference",
+      "id": "UeKUoDbUccQ",
+      "note": "Feeld's design head on rejected directions and naming things without labelling people."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Failures and lessons night",
+      "date": "2026-12-19",
+      "place": "Online",
+      "details": "Saturday · 6:30 pm IST · IxDF Bengaluru · lightning talks on projects that went wrong, not recorded · free",
+      "url": "https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026"
+    }
+  ],
+  "edition": {
+    "week": [
+      {
+        "when": "Thursday · Talk",
+        "title": "IxDF Jeddah asks which UX roles AI will replace, free on Google Meet (8:30 pm IST)",
+        "url": "https://ixdf.org/meetups/ai-will-replace-ux-designers-but-not-all-of-them-dec-10th-2026"
+      },
+      {
+        "when": "Friday · Webinar",
+        "title": "Designlab's free session on a card-based method for designing AI people can undo (10:30 pm IST)",
+        "url": "https://designlab.com/ui-ux-design-events-and-workshops"
+      },
+      {
+        "when": "Until Monday 14 · Call for entries",
+        "title": "Nominations for the UX Design Awards spring 2027 close at the start of next week",
+        "url": "https://ux-design-awards.com/enter/dates"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "skill",
+        "title": "Review an AI feature on 50 messy inputs, not a mockup",
+        "url": "https://www.uxtigers.com/post/tough-lessons-ux",
+        "intro": "Jakob Nielsen warns that polished static mockups hide how much an AI feature's output varies.",
+        "steps": [
+          "Collect about 50 real, messy inputs from users.",
+          "Run them through the live model and review every output.",
+          "Design for the bad ones: confidence cues and an easy undo.",
+          "Give slow tasks a background state instead of a spinner."
+        ],
+        "take": "Bring the worst five outputs to your next design review, not the best.",
+        "links": [
+          {
+            "title": "50 tough lessons for UX",
+            "url": "https://www.uxtigers.com/post/tough-lessons-ux",
+            "source": "UX Tigers",
+            "anchor": "polished static mockups hide"
+          }
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Generate mock data that survives a usability test",
+        "url": "https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/",
+        "intro": "NN/g's Evan Sunwall shows that participants scrutinise tables and charts, so fake-looking data spoils the feedback.",
+        "tool": "Any AI assistant",
+        "code": "Create mock data for a usability test prototype.\n\nAudience: [industry, company size, region, time period]\nNames: [realistic invented names, or real ones]\nFull dataset size: [e.g. 2,400 orders]. Show only [12] rows.\nSort by: [most useful column]\n\nColumns:\n- [column]: [unique / fixed values / format / plausible range]\n- [column]: ...\nValues the test depends on: [e.g. one overdue order near the top]\nDistribution: [normal / Pareto / custom percentages]\n\nThen sum [column] and show your working.\nCheck that [column] totals exactly [number] before you finish.",
+        "code_note": "Fill it from your test tasks, check the totals yourself, and never paste real customer data.",
+        "columns": [
+          {
+            "label": "Use it for",
+            "items": [
+              "Dashboards and tables people will read closely",
+              "Charts where the test checks an outlier"
+            ]
+          },
+          {
+            "label": "Not for",
+            "items": [
+              "Anything containing real or sensitive data",
+              "Trusting the model's claim that totals match"
+            ]
+          }
+        ],
+        "take": "The detailed tactics come from Sunwall's 2024 article; the new video revisits them.",
+        "links": [
+          {
+            "title": "Generating realistic mock data with AI",
+            "url": "https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/",
+            "source": "NN/g video",
+            "anchor": "participants scrutinise tables and charts"
+          },
+          {
+            "title": "Leverage AI for mock tables and charts when testing prototypes",
+            "url": "https://www.nngroup.com/articles/ai-data-prototype-testing/",
+            "source": "NN/g",
+            "anchor": "Sunwall's 2024 article"
+          }
+        ]
+      }
+    ]
+  }
+}

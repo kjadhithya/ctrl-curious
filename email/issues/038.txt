@@ -1,0 +1,35 @@
+Ctrl+Curious · Week ahead edition · Monday, 7 December 2026 · Issue 038
+View online: https://ctrl-curious.vercel.app/issues/038
+
+Today, in brief
+Figma's agent now takes video clips as references (https://www.figma.com/release-notes/), and Claude is testing a sidebar with custom sections (https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/). Android 18 lets phone makers replace the system font (https://developer.android.com/about/versions/18/blog-beta1), so fixed-height text will break.
+
+Read
+Stick to the script, chase the story: 15 new guidelines from real UX interviews: https://www.uxtigers.com/post/ux-roundup-20261204
+How to tell whether your design system documentation works: https://zeroheight.com/blog/how-to-tell-whether-your-design-system-documentation-works/
+Attach videos to the Figma agent: https://www.figma.com/release-notes/
+Anthropic rolling out a new look for Claude on the web: https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/
+The first beta of Android 18: https://developer.android.com/about/versions/18/blog-beta1
+
+Skill of the week
+Review an AI feature on 50 messy inputs, not a mockup: https://www.uxtigers.com/post/tough-lessons-ux
+
+Prompt of the week
+Generate mock data that survives a usability test: https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/
+
+This week in design
+Thursday · Talk · IxDF Jeddah asks which UX roles AI will replace, free on Google Meet (8:30 pm IST): https://ixdf.org/meetups/ai-will-replace-ux-designers-but-not-all-of-them-dec-10th-2026
+Friday · Webinar · Designlab's free session on a card-based method for designing AI people can undo (10:30 pm IST): https://designlab.com/ui-ux-design-events-and-workshops
+Until Monday 14 · Call for entries · Nominations for the UX Design Awards spring 2027 close at the start of next week: https://ux-design-awards.com/enter/dates
+
+Watch
+Redesign a website with ChatGPT: Webflow tutorial: https://www.youtube.com/watch?v=FLqiRrZ8o-Y
+From reference photos to a clickable lunar camera: interactive 3D with Spline AI: https://www.youtube.com/watch?v=Svf0QTHrWfo
+Designing for intimacy and self discovery at Feeld: https://www.youtube.com/watch?v=UeKUoDbUccQ
+
+Meet up
+Failures and lessons night (2026-12-19): https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

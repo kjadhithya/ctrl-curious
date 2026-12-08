@@ -1,0 +1,121 @@
+{
+  "issue": 39,
+  "date": "2026-12-08",
+  "title": "One team moves its design work from Figma to Claude, and Ultramock launches",
+  "dek": "Testing shifting AI output, approval screens, Android Auto's widgets, Figma's agent in FigJam, and two events.",
+  "preheader": "A team swaps Figma for Claude as its design source, Ultramock films your screens, and Figma's agent builds readout decks.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/tue/tue_09.jpg",
+  "hero_alt": "An open laptop whose screen holds the sun over swell lines",
+  "summary": "Ultramock [turns UI screens into device films](https://ultramock.io) and launched on Product Hunt this weekend. One team [moved its design source from Figma to Claude](https://www.designsystemscollective.com/how-we-moved-our-design-work-from-figma-to-claude-a547af73eb01) only after writing 170 rules, and Figma itself says [design judgement is now the scarce skill](https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good).",
+  "reads": [
+    {
+      "title": "How we moved our design work from Figma to Claude",
+      "source": "Design Systems Collective · Daniel Amariei",
+      "url": "https://www.designsystemscollective.com/how-we-moved-our-design-work-from-figma-to-claude-a547af73eb01",
+      "note": "Write the rules before the screens, and make the AI show evidence for its calls."
+    },
+    {
+      "title": "Six methods for testing the usability of an AI feature whose output keeps changing",
+      "source": "UXmatters · Ryan Walton",
+      "url": "https://www.uxmatters.com/mt/archives/2026/12/six-methods-for-testing-the-usability-of-an-ai-feature-whose-output-continually-changes.php",
+      "note": "Pin the model version and fix your inputs before testing an AI feature's usability."
+    },
+    {
+      "title": "Design the approval screen before AI takes action",
+      "source": "Design Systems Collective · Daniil Shakhovskiy",
+      "url": "https://www.designsystemscollective.com/design-the-approval-screen-before-ai-takes-action-8c411268de8b",
+      "note": "Show old and new values, name side effects, and re-ask when the preview goes stale."
+    },
+    {
+      "title": "Android Auto's redesign nears release with six widgets and quick settings",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/",
+      "note": "The hidden car-screen redesign caps widgets at six and adds a light theme."
+    },
+    {
+      "title": "AI can build almost anything, but can it make it good?",
+      "source": "Analytics India Magazine",
+      "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+      "note": "Figma says AI converges on average work, so design judgement is now the scarce skill."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Lodestar demo: make AI follow your design system rules",
+      "channel": "ProtoPie",
+      "id": "jY0_bF-h7tg",
+      "note": "Store your design system rules once, then check AI-built screens against them."
+    },
+    {
+      "title": "Sony Music and VH1 designer breaks down the psychology behind album covers",
+      "channel": "Figma",
+      "id": "W-rpbTb05vE",
+      "note": "Eye-tracking heat maps from 40 people show which elements really hold attention."
+    },
+    {
+      "title": "What has changed? Agentic coding practice, episode 1",
+      "channel": "Apple Developer",
+      "id": "bALWYJ15OVM",
+      "note": "Apple's new series on giving coding agents clear intent without losing the code."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "What will change in 2027 for embedded UI/UX design",
+      "date": "2026-12-10",
+      "place": "Online",
+      "details": "Thursday · 7:30 pm IST · Qt Group webinar with Antti Kujala and a designer panel · free",
+      "url": "https://www.qt.io/events/what-will-change-in-2027-for-embedded-uiux-design"
+    },
+    {
+      "name": "UX where mistakes are expensive, with Zorica Temming",
+      "date": "2026-12-17",
+      "place": "Online",
+      "details": "Thursday · 9:30 pm IST · IxDF Hamburg on Zoom · pitching design by the cost of a user mistake · free",
+      "url": "https://ixdf.org/meetups/work-that-matters-work-you-love-work-that-pays-ux-where-mistakes-are-expensive-with-zorica-temming-dec-17th-2026"
+    }
+  ],
+  "edition": {
+    "tool": {
+      "name": "Ultramock",
+      "url": "https://ultramock.io",
+      "what": "Ultramock turns screenshots, recordings or a browser tab into 3D device shots and short videos, with camera moves built from focus areas you draw. It is best for launch, portfolio and case-study visuals without After Effects.",
+      "meta": "Free with watermark · Pro $120 a year · browser, with an MCP server"
+    },
+    "learn": [
+      {
+        "kind": "tool",
+        "title": "Figma's agent in FigJam and Slides: from sticky notes to a readout deck",
+        "url": "https://help.figma.com/hc/en-us/articles/42091138637079-Work-with-the-Figma-agent-in-FigJam-boards",
+        "intro": "Figma's agent now works on boards and decks, so synthesis and the readout can live in one place.",
+        "steps": [
+          "Select stickies, click Ask agent, and ask for a spec of decisions.",
+          "Attach research PDFs and data, then ask for a journey map.",
+          "In Slides, describe audience and points, refine the outline, then Generate deck.",
+          "Ask the agent to adapt the deck for an executive review."
+        ],
+        "take": "Professional plans and up only, and each request spends AI credits, more for complex tasks.",
+        "links": [
+          {
+            "title": "Work with the Figma agent in FigJam boards",
+            "url": "https://help.figma.com/hc/en-us/articles/42091138637079-Work-with-the-Figma-agent-in-FigJam-boards",
+            "source": "Figma Help Center",
+            "anchor": "click Ask agent"
+          },
+          {
+            "title": "Work with the Figma agent in slide decks",
+            "url": "https://help.figma.com/hc/en-us/articles/42091139542679-Work-with-the-Figma-agent-in-slide-decks",
+            "source": "Figma Help Center",
+            "anchor": "Generate deck"
+          },
+          {
+            "title": "How Figma AI credits work",
+            "url": "https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work",
+            "source": "Figma Help Center",
+            "anchor": "spends AI credits"
+          }
+        ]
+      }
+    ]
+  }
+}

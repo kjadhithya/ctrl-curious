@@ -1,0 +1,31 @@
+Ctrl+Curious · Tools edition · Tuesday, 8 December 2026 · Issue 039
+View online: https://ctrl-curious.vercel.app/issues/039
+
+Today, in brief
+Ultramock turns UI screens into device films (https://ultramock.io) and launched on Product Hunt this weekend. One team moved its design source from Figma to Claude (https://www.designsystemscollective.com/how-we-moved-our-design-work-from-figma-to-claude-a547af73eb01) only after writing 170 rules, and Figma itself says design judgement is now the scarce skill (https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good).
+
+Tool of the day
+Ultramock: https://ultramock.io
+
+Read
+How we moved our design work from Figma to Claude: https://www.designsystemscollective.com/how-we-moved-our-design-work-from-figma-to-claude-a547af73eb01
+Six methods for testing the usability of an AI feature whose output keeps changing: https://www.uxmatters.com/mt/archives/2026/12/six-methods-for-testing-the-usability-of-an-ai-feature-whose-output-continually-changes.php
+Design the approval screen before AI takes action: https://www.designsystemscollective.com/design-the-approval-screen-before-ai-takes-action-8c411268de8b
+Android Auto's redesign nears release with six widgets and quick settings: https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/
+AI can build almost anything, but can it make it good?: https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good
+
+Tool to master
+Figma's agent in FigJam and Slides: from sticky notes to a readout deck: https://help.figma.com/hc/en-us/articles/42091138637079-Work-with-the-Figma-agent-in-FigJam-boards
+
+Watch
+Lodestar demo: make AI follow your design system rules: https://www.youtube.com/watch?v=jY0_bF-h7tg
+Sony Music and VH1 designer breaks down the psychology behind album covers: https://www.youtube.com/watch?v=W-rpbTb05vE
+What has changed? Agentic coding practice, episode 1: https://www.youtube.com/watch?v=bALWYJ15OVM
+
+Meet up
+What will change in 2027 for embedded UI/UX design (2026-12-10): https://www.qt.io/events/what-will-change-in-2027-for-embedded-uiux-design
+UX where mistakes are expensive, with Zorica Temming (2026-12-17): https://ixdf.org/meetups/work-that-matters-work-you-love-work-that-pays-ux-where-mistakes-are-expensive-with-zorica-temming-dec-17th-2026
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

@@ -1,0 +1,177 @@
+{
+  "issue": 40,
+  "date": "2026-12-09",
+  "title": "Canva rebuilds its AI as one agent, and Nano Banana 3 edits in layers",
+  "dek": "Canva's Cora, Nano Banana 3, AI-ready docs, Gemini Notebook, Firjar, a no-noise checklist and pinned table headers.",
+  "preheader": "Canva rebuilt its AI as one agent. Plus why agents misread your design system docs.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/wed/wed_10.jpg",
+  "hero_alt": "Aa in DM Serif Display at six sizes, growing like a building swell",
+  "summary": "Canva rebuilt its AI around [one agent called Cora](https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/), and Google's [Nano Banana 3 splits images into editable layers](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/). A [1,000-run test](https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/) shows agents misread design system docs written for humans. Today's brief: Chrome lets [wide tables scroll with a pinned header](https://developer.chrome.com/blog/single-axis-scroll-containers-ready-for-testing).",
+  "reads": [
+    {
+      "title": "How to make your design system documentation AI-ready",
+      "source": "Smashing Magazine · Luke Murphy",
+      "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "note": "Agents fail on docs written for insiders; publish props, tokens and strictness as data."
+    },
+    {
+      "title": "3 ways to get Figma's agent working from your design system docs",
+      "source": "zeroheight · Liam Thomson",
+      "url": "https://zeroheight.com/blog/3-ways-to-get-figmas-agent-working-from-your-design-system-docs/",
+      "note": "Connect zeroheight in Figma so the agent audits, builds variants and prototypes from your rules."
+    },
+    {
+      "title": "Canva introduces Cora, its next-generation AI design agent",
+      "source": "9to5Mac · Marcus Mendes",
+      "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/",
+      "note": "Canva swapped a dozen agents for one that makes fully editable designs."
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "note": "Edit one object, split images into layers and export SVG, coming to Figma Weave and Adobe."
+    },
+    {
+      "title": "Gemini Notebook for Android gets the Neural Expressive redesign",
+      "source": "9to5Google · Abner Li",
+      "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/",
+      "note": "Top tabs replace a tall bottom bar as Google spreads Neural Expressive across Gemini."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Eugenia Kuyda: take the drop",
+      "channel": "First of Kind",
+      "id": "Htg9u0Xm0hc",
+      "note": "Replika's founder on why chat UI is MS-DOS and what software that feels alive needs."
+    },
+    {
+      "title": "You don't want to be a design engineer",
+      "channel": "Hatch Conference",
+      "id": "y2ppBniiGkk",
+      "note": "Moment's creative director on why most designers asking about the role should skip it."
+    },
+    {
+      "title": "AI workflows in Webflow",
+      "channel": "Webflow",
+      "id": "xw9iVpSTjAU",
+      "note": "Agent instructions carry your brand and design system into Webflow builds, shown end to end."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "AI will replace UX designers. But not all of them.",
+      "date": "2026-12-10",
+      "place": "Online",
+      "details": "Thursday · 8:30 pm IST · IxDF Jeddah on Google Meet · which UX tasks AI automates · free",
+      "url": "https://ixdf.org/meetups/ai-will-replace-ux-designers-but-not-all-of-them-dec-10th-2026"
+    },
+    {
+      "name": "Reversion AI: a card-based method for designing AI people can undo",
+      "date": "2026-12-11",
+      "place": "Online",
+      "details": "Friday · 10:30 pm IST · Designlab talk with Marcos Rezende on Livestorm · about 30 minutes",
+      "url": "https://app.livestorm.co/designlab/reversion-ai-a-card-based-method-for-designing-ai-people-can-undo"
+    },
+    {
+      "name": "NN/g UX Conference, January 2027",
+      "date": "2027-01-19",
+      "place": "Online",
+      "details": "19 Jan to 1 Feb · 9:30 pm IST sessions on Zoom · courses include Designing AI Experiences · from $1,225",
+      "url": "https://nngroup.com/training/january"
+    }
+  ],
+  "edition": {
+    "typeface": {
+      "name": "Firjar",
+      "url": "https://fonts.google.com/specimen/Firjar",
+      "by": "Yazeed Omar, Mestara Type",
+      "get": "Google Fonts (free)",
+      "pair": "Firjar for headings, with Inter and Noto Sans Arabic for body text.",
+      "good_for": "Headlines, branding, bilingual Arabic and Latin UI",
+      "note": "A Kufic-inspired Arabic and Latin family built from quarter circles, with width and weight axes in one file.",
+      "image": "https://ctrl-curious.vercel.app/assets/email/specimens/firjar.jpg"
+    },
+    "learn": [
+      {
+        "kind": "steal",
+        "title": "A content-first checklist from the browser makers",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+        "intro": "The Chrome, Edge, Firefox and MDN teams wrote rules for keeping page chrome small and promos out of the way.",
+        "file": "content-first-rules.md",
+        "code": "# Maximize content and reduce noise\nUsers come for the content. Keep the page frame small, move it out of\nthe way while users read, and show secondary content only when asked.\n\n- DO NOT open newsletter modals, interstitials, or full-screen promos\n  when the page loads.\n- Legally required notices: a small, non-modal bar under 15% of the\n  viewport, with a visible dismiss button.\n- Match the interruption to the stakes: block only for consequential\n  actions, such as deleting an account, paying, or editing personal data.\n- Don't move content while the user reads.\n\nKeep every fixed or sticky bar under 12% of the viewport height.\nUse a single row; don't stack sticky bars.\nHide the top bar while the user scrolls down; bring it back on scroll up.\nPut long or rarely needed content (specs, FAQs, fine print) in details.",
+        "code_note": "Run it as a pass or fail check in design review, or install it for your coding agent.",
+        "meta": "Free · from Modern Web Guidance",
+        "take": "The 12% and 15% limits are their numbers; treat them as review flags, not laws.",
+        "links": [
+          {
+            "title": "Maximize content and reduce noise",
+            "url": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+            "source": "Modern Web Guidance",
+            "anchor": "rules for keeping page chrome small"
+          },
+          {
+            "title": "Modern Web Guidance v1",
+            "url": "https://developer.chrome.com/blog/modern-web-guidance-v1",
+            "source": "Chrome for Developers",
+            "anchor": "install it for your coding agent"
+          },
+          {
+            "title": "Explore skills",
+            "url": "https://developer.chrome.com/docs/modern-web-guidance/explore-skills",
+            "source": "Chrome for Developers",
+            "anchor": "Chrome, Edge, Firefox and MDN teams"
+          }
+        ]
+      },
+      {
+        "kind": "brief",
+        "title": "Single-axis scroll: wide tables that keep their header pinned",
+        "url": "https://developer.chrome.com/blog/single-axis-scroll-containers-ready-for-testing",
+        "intro": "Chrome now lets a box scroll one way and clip the other, ending an old sticky-header fight.",
+        "define": "overflow: auto clip makes a box scroll on one axis only, so its header can stick to the page.",
+        "examples_label": "Where it landed",
+        "examples": [
+          {
+            "name": "Chrome 156",
+            "text": "Shipped single-axis scroll containers on desktop and Android in October.",
+            "url": "https://chromestatus.com/feature/5067363861004288"
+          },
+          {
+            "name": "Chrome 159",
+            "text": "Due 8 December, adds scroll snap inside one-way scrollers, for carousels.",
+            "url": "https://chromestatus.com/release-notes/159"
+          },
+          {
+            "name": "Chrome's demo",
+            "text": "A wide table with a sticky header row and first column, without script.",
+            "url": "https://developer.chrome.com/blog/single-axis-scroll-containers-ready-for-testing"
+          }
+        ],
+        "tips": [
+          "Spec the sticky header row and first column together.",
+          "Ask for overflow: auto clip, not script-cloned headers.",
+          "Give each scrolling table a name and keyboard focus.",
+          "Treat it as an enhancement until Firefox and Safari commit."
+        ],
+        "why": "Frozen headers on wide data tables are a common ask engineers push back on; in Chrome it's now plain CSS.",
+        "take": "The keyboard tip comes from Modern Web Guidance; the rest follow Chrome's post.",
+        "links": [
+          {
+            "title": "Single-axis scroll containers, ready for testing",
+            "url": "https://developer.chrome.com/blog/single-axis-scroll-containers-ready-for-testing",
+            "source": "Chrome for Developers",
+            "anchor": "scroll one way and clip the other"
+          },
+          {
+            "title": "Adapt to the form factor",
+            "url": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/user-experience/form-factor-adaptation.md",
+            "source": "Modern Web Guidance",
+            "anchor": "a name and keyboard focus"
+          }
+        ]
+      }
+    ]
+  }
+}

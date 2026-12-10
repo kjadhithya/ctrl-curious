@@ -1,0 +1,34 @@
+Ctrl+Curious · Case study edition · Thursday, 10 December 2026 · Issue 041
+View online: https://ctrl-curious.vercel.app/issues/041
+
+Today, in brief
+Anthropic launched Explore, a gallery of shared Claude artifacts (https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/), and Framer's agent can now follow one skill across a whole workspace (https://www.framer.com/updates/workspace-skills). In today's case study, 1Password's design team (https://www.figma.com/blog/1password-figma-make/) shows how a prototype playground keeps AI-built screens on its system.
+
+Read
+Anthropic launches Explore for sharing Claude creations: https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+Framer's agent now applies skills across a whole workspace: https://www.framer.com/updates/workspace-skills
+Why people ignore emergency alerts: writing for the exhausted: https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017
+Google brings its Gemini agent and team minis to Workspace: https://www.testingcatalog.com/google-brings-gemini-agent-and-minis-to-google-workspace/
+Inside a Figma PM's AI toolkit: https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/
+
+How they work
+SAP's design chief puts designers inside AI evals: https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265
+
+Decision toolkit
+Undo an AI action, or offer a correction?: https://www.designsystemscollective.com/your-ais-undo-button-can-t-take-back-an-email-626d1bd2decb
+
+Case study
+How 1Password uses Figma Make to design for trust and certainty: https://www.figma.com/blog/1password-figma-make/
+
+Watch
+Noah Levin: the new way Figma builds Figma (in Figma): https://www.youtube.com/watch?v=qXQ1WzNxicE
+Prototype with intention: agentic coding practice, episode 2: https://www.youtube.com/watch?v=4aj51KwATDw
+Introducing Explore: https://www.youtube.com/watch?v=fUFePz0A2bs
+
+Meet up
+Designing with AI: inside a product design team's workflow (2026-12-15): https://ixdf.org/meetups/designing-with-ai-inside-a-product-design-team-s-workflow-dec-15th-2026
+Figma to code workflow for designers (2026-12-19): https://www.uxcommunity.in/events
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

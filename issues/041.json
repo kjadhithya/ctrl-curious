@@ -1,0 +1,168 @@
+{
+  "issue": 41,
+  "date": "2026-12-10",
+  "title": "Claude adds Explore for shared artifacts, and Framer shares skills",
+  "dek": "Claude's Explore, Framer workspace skills, Gemini agents in Workspace, writing alerts, 1Password's prototype playground, two events.",
+  "preheader": "Claude opens a gallery for shared artifacts, and 1Password shows how it keeps AI-built screens on-brand.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/thu/thu_06.jpg",
+  "hero_alt": "Four teammates’ cursors with name tags heading for one ochre circle",
+  "summary": "Anthropic launched [Explore, a gallery of shared Claude artifacts](https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/), and Framer's agent can now [follow one skill across a whole workspace](https://www.framer.com/updates/workspace-skills). In today's case study, [1Password's design team](https://www.figma.com/blog/1password-figma-make/) shows how a prototype playground keeps AI-built screens on its system.",
+  "reads": [
+    {
+      "title": "Anthropic launches Explore for sharing Claude creations",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "note": "Teams can reuse and copy each other's Claude-built tools, a new home for prototypes."
+    },
+    {
+      "title": "Framer's agent now applies skills across a whole workspace",
+      "source": "Framer",
+      "url": "https://www.framer.com/updates/workspace-skills",
+      "note": "Write brand rules or a handoff checklist once, and the agent uses it everywhere."
+    },
+    {
+      "title": "Why people ignore emergency alerts: writing for the exhausted",
+      "source": "UX Collective · Rita Kind-Envy",
+      "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017",
+      "note": "Lessons from Ukraine's alert apps on writing for readers too tired to trust you."
+    },
+    {
+      "title": "Google brings its Gemini agent and team minis to Workspace",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/google-brings-gemini-agent-and-minis-to-google-workspace/",
+      "note": "AI coworkers get their own accounts and join comment threads in Docs and Chat."
+    },
+    {
+      "title": "Inside a Figma PM's AI toolkit",
+      "source": "Figma blog",
+      "url": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "note": "Figma's PMs share 31 skills, and an agent bug-bashes from a FigJam script."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Noah Levin: the new way Figma builds Figma (in Figma)",
+      "channel": "Dive Club",
+      "id": "qXQ1WzNxicE",
+      "note": "Figma's VP of design shows real crit files, a nightly prototyping playground and handoff."
+    },
+    {
+      "title": "Prototype with intention: agentic coding practice, episode 2",
+      "channel": "Apple Developer",
+      "id": "4aj51KwATDw",
+      "note": "Push coding agents past default conventions, then test concepts with long text and real images."
+    },
+    {
+      "title": "Introducing Explore",
+      "channel": "Claude",
+      "id": "fUFePz0A2bs",
+      "note": "Out this week: browse shared artifacts and ask Claude to adapt one to your work."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Designing with AI: inside a product design team's workflow",
+      "date": "2026-12-15",
+      "place": "Online",
+      "details": "Tuesday · IxDF Istanbul · HangiKredi's Atakan Oruç Uyan · 9:30 to 10:30pm IST",
+      "url": "https://ixdf.org/meetups/designing-with-ai-inside-a-product-design-team-s-workflow-dec-15th-2026"
+    },
+    {
+      "name": "Figma to code workflow for designers",
+      "date": "2026-12-19",
+      "place": "Bengaluru",
+      "details": "Saturday · hands-on session listed on UX Community · 10am to 1pm",
+      "url": "https://www.uxcommunity.in/events"
+    }
+  ],
+  "edition": {
+    "case": {
+      "title": "How 1Password uses Figma Make to design for trust and certainty",
+      "url": "https://www.figma.com/blog/1password-figma-make/",
+      "studio": "1Password design and design systems team",
+      "client": "1Password",
+      "note": "AI-built UI had to follow 1Password's rules, so the team built a prototype playground mapped to its Figma library."
+    },
+    "learn": [
+      {
+        "kind": "people",
+        "title": "SAP's design chief puts designers inside AI evals",
+        "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+        "person": {
+          "name": "Arin Bhowmick",
+          "role": "Chief design officer, SAP",
+          "initials": "AB"
+        },
+        "intro": "Arin Bhowmick argues an AI can pass every technical eval and still fail the user.",
+        "steps": [
+          "Write the criterion: say what's missing instead of guessing.",
+          "Audit test sets for messy, half-finished real inputs.",
+          "Rank failures by frequency, impact and persistence."
+        ],
+        "source_line": "From Arin Bhowmick's essay in UX Collective · our takeaways",
+        "take": "Bring three messy prompts from your own research to the next eval review.",
+        "links": [
+          {
+            "title": "The human-centered approach designers bring to AI evals",
+            "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+            "source": "UX Collective",
+            "anchor": "pass every technical eval"
+          },
+          {
+            "title": "Severity ratings for usability problems",
+            "url": "https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/",
+            "source": "Nielsen Norman Group",
+            "anchor": "frequency, impact and persistence"
+          }
+        ]
+      },
+      {
+        "kind": "decision",
+        "title": "Undo an AI action, or offer a correction?",
+        "url": "https://www.designsystemscollective.com/your-ais-undo-button-can-t-take-back-an-email-626d1bd2decb",
+        "intro": "Once an AI's action leaves your product, Undo can promise more than it can deliver.",
+        "columns": [
+          {
+            "label": "Offer cancel when",
+            "items": [
+              "The action still sits in a queue you control",
+              "Nobody outside the product has seen it",
+              "The server can confirm the stop"
+            ]
+          },
+          {
+            "label": "Offer a correction when",
+            "items": [
+              "Another service has accepted the action",
+              "The outcome is unclear, so show it's checking",
+              "Someone may already have read it"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "name": "Gmail",
+            "text": "Undo Send only works inside a 5 to 30 second window you set.",
+            "url": "https://support.google.com/mail/answer/2819488"
+          }
+        ],
+        "rule": "If the server can't stop it, don't call the button Undo.",
+        "take": "The rule is our reading of the essay; keep the final status in history, not just a toast.",
+        "links": [
+          {
+            "title": "Your AI's undo button can't take back an email",
+            "url": "https://www.designsystemscollective.com/your-ais-undo-button-can-t-take-back-an-email-626d1bd2decb",
+            "source": "Design Systems Collective",
+            "anchor": "Undo can promise more than it can deliver"
+          },
+          {
+            "title": "Send or unsend Gmail messages",
+            "url": "https://support.google.com/mail/answer/2819488",
+            "source": "Gmail Help",
+            "anchor": "5 to 30 second window"
+          }
+        ]
+      }
+    ]
+  }
+}

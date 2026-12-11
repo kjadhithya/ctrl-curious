@@ -1,0 +1,163 @@
+{
+  "issue": 42,
+  "date": "2026-12-11",
+  "title": "Spline 2.5 brings path tracing to the browser, and Linear adds agents",
+  "dek": "Spline 2.5, the new Linear, Booking.com's hypothesis template, five weekend videos, ibelick's design skills, three events.",
+  "preheader": "Spline renders like a 3D studio, Linear hands work to agents, and five videos for the weekend.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/fri/fri_03.jpg",
+  "hero_alt": "A pixel beach with an umbrella, a towel, blocky waves and a big sun",
+  "summary": "Spline 2.5 [brings path tracing and shader nodes to the browser](https://whatships.com/videos/spline-2-5-316539/), and Linear [put agents across its whole product loop at Orbit](https://opentools.ai/news/linear-ai-workbench-review-agent-pricing-beta-guide). Worth stealing this weekend: Booking.com's [three-part hypothesis template](https://uxmag.com/articles/book-excerpt-the-scientific-mindset), and [a skill set that audits screens against your own rules](https://github.com/ibelick/skills).",
+  "reads": [
+    {
+      "title": "Spline 2.5 adds path tracing, shader nodes and agent workflows",
+      "source": "WhatShips",
+      "url": "https://whatships.com/videos/spline-2-5-316539/",
+      "note": "Photoreal 3D renders, with refraction and motion blur, without leaving Spline."
+    },
+    {
+      "title": "Linear unveils Workbench, Linear Code and a review agent at Orbit",
+      "source": "OpenTools",
+      "url": "https://opentools.ai/news/linear-ai-workbench-review-agent-pricing-beta-guide",
+      "note": "What's live and what's beta as Linear hands triage and review to agents."
+    },
+    {
+      "title": "Book excerpt: The scientific mindset",
+      "source": "UX Magazine · Stefan Thomke",
+      "url": "https://uxmag.com/articles/book-excerpt-the-scientific-mindset",
+      "note": "Booking.com's hypothesis template: name what would prove you wrong before you ship."
+    },
+    {
+      "title": "Product design and the art of negotiation",
+      "source": "UX Magazine · Pavel Bukengolts",
+      "url": "https://uxmag.com/articles/product-design-and-the-art-of-negotiation",
+      "note": "Friction never disappears, it moves, so ask who pays before you ship."
+    },
+    {
+      "title": "Meet Maturing Design Systems, a new Smashing book",
+      "source": "Smashing Magazine",
+      "url": "https://www.smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "note": "Ben Callahan maps four stages a design system team grows through."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Is the SaaSpocalypse real? With Basecamp CEO Jason Fried",
+      "channel": "Every",
+      "id": "8EVMh017XPk",
+      "note": "An hour with Jason Fried on keeping a product coherent when building costs nothing."
+    },
+    {
+      "title": "Build with full context using Code Layers and Specs",
+      "channel": "Figma",
+      "id": "ZjnmbxmmfPM",
+      "note": "New today: gather context in Specs, prototype in code layers, then hand off."
+    },
+    {
+      "title": "New in Paper: remote MCP, rich text editing, Paper Mono, and more",
+      "channel": "Paper",
+      "id": "wbo0tAAIl90",
+      "note": "Prompt the Paper canvas from any cloud agent, plus a roadmap for components."
+    },
+    {
+      "title": "Focus management in Rive: keyboard, gamepad and TV remote navigation",
+      "channel": "Rive",
+      "id": "3dHV9y8qjh0",
+      "note": "Make interactive Rive UI keyboard-friendly with focus states and tab order."
+    },
+    {
+      "title": "Introducing Spline 2.5: path tracing, shader nodes, agentic workflows",
+      "channel": "Spline",
+      "id": "Ie0GdvjSOa4",
+      "note": "This week's 3D tool launch in one minute."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Design School S11: think in systems, not screens",
+      "date": "2026-12-12",
+      "place": "Bengaluru",
+      "details": "Saturday · Bellandur · 11:30am · Snabbit's Rahul Sarkar on scaling design systems · free, host approval",
+      "url": "https://luma.com/h304pzhl"
+    },
+    {
+      "name": "Design Systems WTF #70: what will happen with design systems in 2027?",
+      "date": "2026-12-23",
+      "place": "Online",
+      "details": "Wednesday · zeroheight · 9:30pm IST",
+      "url": "https://zeroheight.com/webinars/"
+    },
+    {
+      "name": "ICoRD'27: Design of AI, design by AI, design with AI",
+      "date": "2027-01-06",
+      "place": "Bengaluru",
+      "details": "6 to 9 January · IISc · research conference with a UI, UX and HCI track · paid",
+      "url": "https://dm.iisc.ac.in/icord27/"
+    }
+  ],
+  "edition": {
+    "shelf": [
+      {
+        "title": "A street-level identity for the New York Philharmonic, harp-playing pigeon included",
+        "credit": "JKR, for the New York Philharmonic",
+        "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/"
+      },
+      {
+        "title": "Resizable widgets above search results, the biggest change to Root Search yet",
+        "credit": "Raycast 2.16",
+        "url": "https://www.raycast.com/changelog/macos/2-16"
+      },
+      {
+        "title": "Peek now animates as it grows into a tab or split view",
+        "credit": "Dia 1.61, The Browser Company",
+        "url": "https://www.diabrowser.com/changelog/mac/1-61-0"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "install",
+        "title": "ibelick's skills make your coding agent audit a screen against your own rules",
+        "url": "https://github.com/ibelick/skills",
+        "intro": "Julien Thibeaut's free skills launched on 30 November and passed 1,500 GitHub stars in a week.",
+        "skill": {
+          "name": "ibelick/skills",
+          "by": "Julien Thibeaut (ibelick)",
+          "cost": "Free, MIT licence"
+        },
+        "changes": [
+          "Audits one screen against your DESIGN.md, never touching code.",
+          "Reports three findings at most, then asks which to plan.",
+          "Turns a site you admire into tokens and rules you can reuse.",
+          "Writes a DESIGN.md from your repo or a public website."
+        ],
+        "install": [
+          {
+            "where": "Claude Code, Cursor, Codex and other agents",
+            "how": "Run the maker's one-line install for the whole set.",
+            "code": "npx skills add ibelick/skills"
+          },
+          {
+            "where": "one skill only",
+            "how": "Add a single skill, such as extract-taste.",
+            "code": "npx skills add https://github.com/ibelick/skills --skill extract-taste"
+          }
+        ],
+        "try": "Run create-design-md on your repo, then improve-ui on your settings page.",
+        "take": "Featured on Codrops; extract-taste needs Node 18 and Chromium installed.",
+        "links": [
+          {
+            "title": "ibelick/skills on GitHub",
+            "url": "https://github.com/ibelick/skills",
+            "source": "GitHub",
+            "anchor": "Julien Thibeaut's free skills"
+          },
+          {
+            "title": "ibelick skills on Codrops Discover",
+            "url": "https://tympanus.net/codrops/discover/ibelick-skills/",
+            "source": "Codrops",
+            "anchor": "Featured on Codrops"
+          }
+        ]
+      }
+    ]
+  }
+}

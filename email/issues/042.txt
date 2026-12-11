@@ -1,0 +1,36 @@
+Ctrl+Curious · Weekend edition · Friday, 11 December 2026 · Issue 042
+View online: https://ctrl-curious.vercel.app/issues/042
+
+Today, in brief
+Spline 2.5 brings path tracing and shader nodes to the browser (https://whatships.com/videos/spline-2-5-316539/), and Linear put agents across its whole product loop at Orbit (https://opentools.ai/news/linear-ai-workbench-review-agent-pricing-beta-guide). Worth stealing this weekend: Booking.com's three-part hypothesis template (https://uxmag.com/articles/book-excerpt-the-scientific-mindset), and a skill set that audits screens against your own rules (https://github.com/ibelick/skills).
+
+Read
+Spline 2.5 adds path tracing, shader nodes and agent workflows: https://whatships.com/videos/spline-2-5-316539/
+Linear unveils Workbench, Linear Code and a review agent at Orbit: https://opentools.ai/news/linear-ai-workbench-review-agent-pricing-beta-guide
+Book excerpt: The scientific mindset: https://uxmag.com/articles/book-excerpt-the-scientific-mindset
+Product design and the art of negotiation: https://uxmag.com/articles/product-design-and-the-art-of-negotiation
+Meet Maturing Design Systems, a new Smashing book: https://www.smashingmagazine.com/2026/12/maturing-design-systems-pre-release/
+
+Power-up
+ibelick's skills make your coding agent audit a screen against your own rules: https://github.com/ibelick/skills
+
+Inspiration shelf
+A street-level identity for the New York Philharmonic, harp-playing pigeon included (JKR, for the New York Philharmonic): https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/
+Resizable widgets above search results, the biggest change to Root Search yet (Raycast 2.16): https://www.raycast.com/changelog/macos/2-16
+Peek now animates as it grows into a tab or split view (Dia 1.61, The Browser Company): https://www.diabrowser.com/changelog/mac/1-61-0
+
+Weekend watchlist
+Is the SaaSpocalypse real? With Basecamp CEO Jason Fried: https://www.youtube.com/watch?v=8EVMh017XPk
+Build with full context using Code Layers and Specs: https://www.youtube.com/watch?v=ZjnmbxmmfPM
+New in Paper: remote MCP, rich text editing, Paper Mono, and more: https://www.youtube.com/watch?v=wbo0tAAIl90
+Focus management in Rive: keyboard, gamepad and TV remote navigation: https://www.youtube.com/watch?v=3dHV9y8qjh0
+Introducing Spline 2.5: path tracing, shader nodes, agentic workflows: https://www.youtube.com/watch?v=Ie0GdvjSOa4
+
+Meet up
+Design School S11: think in systems, not screens (2026-12-12): https://luma.com/h304pzhl
+Design Systems WTF #70: what will happen with design systems in 2027? (2026-12-23): https://zeroheight.com/webinars/
+ICoRD'27: Design of AI, design by AI, design with AI (2027-01-06): https://dm.iisc.ac.in/icord27/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

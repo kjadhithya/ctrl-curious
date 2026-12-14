@@ -1,0 +1,37 @@
+Ctrl+Curious · Week ahead edition · Monday, 14 December 2026 · Issue 043
+View online: https://ctrl-curious.vercel.app/issues/043
+
+Today, in brief
+Figma's agent now wires up prototypes (https://releasebot.io/updates/figma), and Gemini Live puts talking and typing in one box (https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/). This week's skill is Jakob Nielsen's three-link test for features nobody finds (https://www.uxtigers.com/post/discoverability), and standalone Claude Design closes today (https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude).
+
+Read
+Prototype with more creative control: https://releasebot.io/updates/figma
+Gemini Live redesign now lets you talk and type in real time: https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/
+Anthropic prepares to merge Chat and Code in Claude: https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/
+Intent is the interface, but AI still treats whims as orders: https://www.uxtigers.com/post/ux-roundup-20261211
+The secret of tomorrow: moving beyond flat design to interactive experiences: https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/
+
+Skill of the week
+Find which link breaks when users miss a feature: https://www.uxtigers.com/post/discoverability
+
+Prompt of the week
+Run your heuristic review first, then compare with AI: https://www.uxtigers.com/post/ux-roundup-20261207
+
+This week in design
+Monday · Deadline · The standalone Claude Design site closes today, so move or download your projects first: https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
+Tuesday · Livestream · Maze's CEO on how UX and market research blurred in 2026, and what comes next (10:30 pm IST): https://maze.co/events/research-reflections-2026/
+Friday · Call for entries · Final entry deadline for the 31st Webby Awards, with categories for apps, sites and AI: https://www.webbyawards.com/how-to-enter-the-webby-awards/
+
+Watch
+Why AI is letting us do dumb things faster: https://www.youtube.com/watch?v=asPA1ke_c8c
+CSS Wrapped 2026: https://www.youtube.com/watch?v=e9fDnruqBJ8
+Gemini 4 Neon won my 25-task AI benchmark. Opus 5.5 is still my daily driver.: https://www.youtube.com/watch?v=HnUtw3IWT3k
+
+Meet up
+Defensible design: making confident decisions at speed (2027-01-13): https://www.usertesting.com/resources/webinars/defensible-design-making-confident-decisions-speed-0
+DS:Live: Oliver Schöndorfer on why bad typography kills UX (2027-01-14): https://zeroheight.com/webinars/
+Get started with design systems people and AI can use (2027-01-21): https://ixdf.org/master-classes/get-started-with-design-systems-people-and-ai-can-use
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

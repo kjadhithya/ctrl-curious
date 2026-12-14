@@ -1,0 +1,161 @@
+{
+  "issue": 43,
+  "date": "2026-12-14",
+  "title": "Figma's agent builds prototypes, and Gemini Live lets you type and talk",
+  "dek": "Figma prototyping, Gemini Live, a Claude merge test, Nielsen on discoverability and intent, three videos, three events.",
+  "preheader": "Figma's agent wires prototypes, Gemini Live merges voice and text, and a three-link test for hidden features.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/mon/mon_06.jpg",
+  "hero_alt": "The phases of the moon as page dots over a night sea",
+  "summary": "Figma's agent [now wires up prototypes](https://releasebot.io/updates/figma), and Gemini Live [puts talking and typing in one box](https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/). This week's skill is Jakob Nielsen's [three-link test for features nobody finds](https://www.uxtigers.com/post/discoverability), and [standalone Claude Design closes today](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude).",
+  "reads": [
+    {
+      "title": "Prototype with more creative control",
+      "source": "Releasebot · Figma release notes",
+      "url": "https://releasebot.io/updates/figma",
+      "note": "Ask the agent to wire prototypes, or connect them from Codex and Cursor over MCP."
+    },
+    {
+      "title": "Gemini Live redesign now lets you talk and type in real time",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+      "note": "Voice and text now share one input box, with a clear point to switch modes."
+    },
+    {
+      "title": "Anthropic prepares to merge Chat and Code in Claude",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/",
+      "note": "A beta tests one composer with a mode switch in place of separate chat and code."
+    },
+    {
+      "title": "Intent is the interface, but AI still treats whims as orders",
+      "source": "UX Tigers · Jakob Nielsen",
+      "url": "https://www.uxtigers.com/post/ux-roundup-20261211",
+      "note": "Six facets of intent, and which control to offer when a request is vague."
+    },
+    {
+      "title": "The secret of tomorrow: moving beyond flat design to interactive experiences",
+      "source": "Smashing Magazine · Soumyo Chaki",
+      "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "note": "From flat to Liquid Glass: pick a visual style for the job, not the trend."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Why AI is letting us do dumb things faster",
+      "channel": "Lenny's Podcast",
+      "id": "asPA1ke_c8c",
+      "note": "Jeff Patton on why shipping faster with AI doesn't fix building the wrong thing."
+    },
+    {
+      "title": "CSS Wrapped 2026",
+      "channel": "Chrome for Developers",
+      "id": "e9fDnruqBJ8",
+      "note": "The year's 33 new CSS and UI features, so you can spec them natively."
+    },
+    {
+      "title": "Gemini 4 Neon won my 25-task AI benchmark. Opus 5.5 is still my daily driver.",
+      "channel": "How I AI",
+      "id": "HnUtw3IWT3k",
+      "note": "Claire Vo blind-tests models on real design tasks, and which to trust for new UI."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Defensible design: making confident decisions at speed",
+      "date": "2027-01-13",
+      "place": "Online",
+      "details": "Wednesday · UserTesting webinar with Figma and CarMax",
+      "url": "https://www.usertesting.com/resources/webinars/defensible-design-making-confident-decisions-speed-0"
+    },
+    {
+      "name": "DS:Live: Oliver Schöndorfer on why bad typography kills UX",
+      "date": "2027-01-14",
+      "place": "Online",
+      "details": "Thursday · 9:30 pm IST · zeroheight",
+      "url": "https://zeroheight.com/webinars/"
+    },
+    {
+      "name": "Get started with design systems people and AI can use",
+      "date": "2027-01-21",
+      "place": "Online",
+      "details": "Thursday · 9:30 pm IST · IxDF master class with design systems lead Jarvis Moore · paid",
+      "url": "https://ixdf.org/master-classes/get-started-with-design-systems-people-and-ai-can-use"
+    }
+  ],
+  "edition": {
+    "week": [
+      {
+        "when": "Monday · Deadline",
+        "title": "The standalone Claude Design site closes today, so move or download your projects first",
+        "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+      },
+      {
+        "when": "Tuesday · Livestream",
+        "title": "Maze's CEO on how UX and market research blurred in 2026, and what comes next (10:30 pm IST)",
+        "url": "https://maze.co/events/research-reflections-2026/"
+      },
+      {
+        "when": "Friday · Call for entries",
+        "title": "Final entry deadline for the 31st Webby Awards, with categories for apps, sites and AI",
+        "url": "https://www.webbyawards.com/how-to-enter-the-webby-awards/"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "skill",
+        "title": "Find which link breaks when users miss a feature",
+        "url": "https://www.uxtigers.com/post/discoverability",
+        "intro": "Jakob Nielsen treats discovery as a chain: users must know a feature exists, find it, then try it.",
+        "steps": [
+          "Pick an under-used feature and ask which link broke.",
+          "Existence: run an awareness test with decoy features.",
+          "Location: set a task and watch for unaided finding.",
+          "Operation: add previews, undo and outcome-based labels."
+        ],
+        "take": "Measure 30-day adoption in the target segment before you prune anything.",
+        "links": [
+          {
+            "title": "Discoverability: a feature users can't find doesn't exist",
+            "url": "https://www.uxtigers.com/post/discoverability",
+            "source": "UX Tigers",
+            "anchor": "treats discovery as a chain"
+          }
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Run your heuristic review first, then compare with AI",
+        "url": "https://www.uxtigers.com/post/ux-roundup-20261207",
+        "intro": "Nielsen's rule for AI reviews: inspect first, compare later, and make every finding cite its evidence.",
+        "tool": "Any AI assistant",
+        "code": "You are a senior usability reviewer. Below are [screens or flow] for [product], used by [user type] to [key task].\n\n1. Evaluate the design against [Nielsen's 10 heuristics or our own set].\n2. For each issue: name the heuristic, give a severity from 0 to 4 with one line of reasoning, and point to the exact element, label or state. No evidence, no finding.\n3. Rank findings by severity, highest first. Skip anything you can't defend.\n\nThen compare with my own findings: [paste my list].\nShow issues only you found, issues only I found, and shared issues where our severity differs. For each gap, argue which rating is right.",
+        "code_note": "Write your own findings before you run it, so the AI's list can't anchor you.",
+        "columns": [
+          {
+            "label": "Use it for",
+            "items": [
+              "Calibrating a review before design critique",
+              "A ranked second pass on a flow about to ship"
+            ]
+          },
+          {
+            "label": "Not for",
+            "items": [
+              "Replacing usability testing with real users",
+              "Running the AI first, then nodding along"
+            ]
+          }
+        ],
+        "take": "The prompt is our adaptation; Nielsen describes the method, not the wording.",
+        "links": [
+          {
+            "title": "UX Roundup: GUI history, coaching heuristic evaluation",
+            "url": "https://www.uxtigers.com/post/ux-roundup-20261207",
+            "source": "UX Tigers",
+            "anchor": "inspect first, compare later"
+          }
+        ]
+      }
+    ]
+  }
+}

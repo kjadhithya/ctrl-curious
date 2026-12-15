@@ -1,0 +1,32 @@
+Ctrl+Curious · Tools edition · Tuesday, 15 December 2026 · Issue 044
+View online: https://ctrl-curious.vercel.app/issues/044
+
+Today, in brief
+Google Flow can now split images into layers and extract SVGs (https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/). Gemini's new agent tab asks before it sends or buys (https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/), a pattern worth studying for proactive AI. And Figma's prototype transitions now take variables (https://www.youtube.com/watch?v=fGh48uaLH3k).
+
+Tool of the day
+Google Flow tools with Nano Banana 3: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/
+
+Read
+AI won't tell you what you need to hear: your idea sucks: https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca
+Every blocker is a tool you haven't built yet: https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb
+Google launches a proactive agent in the Gemini app: https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/
+iOS 27.3 ships Apple's redesigned Health app: https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/
+Claude builds custom Home Screen widgets on iOS and Android: https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/
+
+Tool to master
+Framer branching: split stray edits before you merge: https://www.framer.com/updates/branching-update
+
+Watch
+Figma prototyping updates with the agent, motion play options, and transition variables: https://www.youtube.com/watch?v=fGh48uaLH3k
+Why every app looks the same (and how to break out): https://www.youtube.com/watch?v=1MsKEQGg7y0
+Your users aren't lazy. Your product is too much work, with Dani Donovan: https://www.youtube.com/watch?v=GyXV1M5cxyc
+
+Meet up
+Design unwrapped: reflections on 2026 and signals for 2027 (2026-12-16): https://ixdf.org/meetups/design-unwrapped-reflections-on-2026-and-signals-for-2027-dec-16th-2026
+Failures and lessons night (2026-12-19): https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026
+Design study club: learn together, grow together (2027-01-08): https://ixdf.org/meetups/design-study-club-learn-together-grow-together-jan-7th-2027
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

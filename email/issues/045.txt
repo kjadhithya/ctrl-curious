@@ -1,0 +1,35 @@
+Ctrl+Curious · Type edition · Wednesday, 16 December 2026 · Issue 045
+View online: https://ctrl-curious.vercel.app/issues/045
+
+Today, in brief
+Figma now lists agent connectors in its Community (https://www.figma.com/release-notes/?title=discover-connectors-in-the-community), so the agent can pull context from your other tools. Jakob Nielsen finds seven of eight new AI heuristics restate his 1994 ten (https://www.uxtigers.com/post/ux-roundup-20261214). Today's type pick, Sistype (https://github.com/googlefonts/sistype), was drawn for subtitles over moving video.
+
+Read
+Stop answering me. Show me where I am.: https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9
+Designing with AI: what I learned at Design Matters Tokyo 2026: https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398
+Discover connectors in the Community: https://www.figma.com/release-notes/?title=discover-connectors-in-the-community
+Android Auto redesign rolls out in beta with full-screen maps, no widgets yet: https://www.techrepublic.com/article/news-android-auto-redesign-beta-full-screen-maps-widgets/
+Google won search. Windows won the ecosystem. What will AI assistants win?: https://uxmag.com/articles/google-won-search-windows-won-the-ecosystem-what-will-ai-assistants-win
+
+Steal this
+A citation component spec for AI answers: https://www.designsystemscollective.com/part-3-what-should-your-ai-show-when-it-cites-a-source-028dbd1e8a28
+
+10-minute brief
+The eight AI heuristics, and the classics behind them: https://uxdesignlab.com/insights/eight-heuristics-for-generative-and-agentic-ai-products/
+
+Typeface spotlight
+Sistype: https://github.com/googlefonts/sistype
+
+Watch
+Framer MCP: build with Claude and Claude Code: https://www.youtube.com/watch?v=f0RaR0OVCwU
+Segments, cohorts, funnels: https://www.youtube.com/watch?v=rC3EBUDp_Fo
+View Source: code, craft and the making of Source: https://www.youtube.com/watch?v=cl7KmYdOzrg
+
+Meet up
+Failures and lessons night (2026-12-19): https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026
+Beyond the interface: rethinking the role of a designer in 2027 (2026-12-20): https://ixdf.org/meetups/beyond-the-interface-rethinking-the-role-of-a-designer-in-2027-dec-20th-2026
+The Intentional Design Leadership Circle, winter 2027 (2027-01-20): https://www.eventcreate.com/e/intentional-design-winter-2027
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

@@ -1,0 +1,184 @@
+{
+  "issue": 45,
+  "date": "2026-12-16",
+  "title": "Figma lists agent connectors in Community, and Android Auto's redesign hits beta",
+  "dek": "Long AI chats need maps, Figma connectors, Android Auto's beta, Sistype, a citation spec and AI heuristics.",
+  "preheader": "Figma's agent connectors get a Community home, and the eight new AI heuristics, checked against the classic ten.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/wed/wed_07.jpg",
+  "hero_alt": "The letter o as a moon rising over a woodblock sea",
+  "summary": "Figma now lists [agent connectors in its Community](https://www.figma.com/release-notes/?title=discover-connectors-in-the-community), so the agent can pull context from your other tools. Jakob Nielsen finds [seven of eight new AI heuristics restate his 1994 ten](https://www.uxtigers.com/post/ux-roundup-20261214). Today's type pick, [Sistype](https://github.com/googlefonts/sistype), was drawn for subtitles over moving video.",
+  "reads": [
+    {
+      "title": "Stop answering me. Show me where I am.",
+      "source": "UX Collective · Adrian Levy",
+      "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9",
+      "note": "Long AI chats hide their shape; the next interface should be a map you can walk."
+    },
+    {
+      "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+      "source": "UX Collective · Kristina Volchek",
+      "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398",
+      "note": "Seven lessons from 16 talks on when designers should, and shouldn't, reach for AI."
+    },
+    {
+      "title": "Discover connectors in the Community",
+      "source": "Figma release notes",
+      "url": "https://www.figma.com/release-notes/?title=discover-connectors-in-the-community",
+      "note": "Find connectors in Community or agent chat to feed other tools' context into Figma's agent."
+    },
+    {
+      "title": "Android Auto redesign rolls out in beta with full-screen maps, no widgets yet",
+      "source": "TechRepublic",
+      "url": "https://www.techrepublic.com/article/news-android-auto-redesign-beta-full-screen-maps-widgets/",
+      "note": "Edge-to-edge Maps, floating media controls and a light theme reshape the car screen."
+    },
+    {
+      "title": "Google won search. Windows won the ecosystem. What will AI assistants win?",
+      "source": "UX Magazine · ShaoTung Lien",
+      "url": "https://uxmag.com/articles/google-won-search-windows-won-the-ecosystem-what-will-ai-assistants-win",
+      "note": "Three tests for whether your product will end up redesigned around one assistant."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Framer MCP: build with Claude and Claude Code",
+      "channel": "Framer",
+      "id": "f0RaR0OVCwU",
+      "note": "New this week: Framer shows Claude and Claude Code editing your site through its MCP."
+    },
+    {
+      "title": "Segments, cohorts, funnels",
+      "channel": "NNgroup",
+      "id": "rC3EBUDp_Fo",
+      "note": "Why averaged metrics mislead, and how slicing by segment and cohort finds the real story."
+    },
+    {
+      "title": "View Source: code, craft and the making of Source",
+      "channel": "Webflow",
+      "id": "cl7KmYdOzrg",
+      "note": "Webflow's team on treating code as the source of truth in its new agentic workspace."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Failures and lessons night",
+      "date": "2026-12-19",
+      "place": "Online",
+      "details": "Saturday · 6:30 pm IST · IxDF Bengaluru",
+      "url": "https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026"
+    },
+    {
+      "name": "Beyond the interface: rethinking the role of a designer in 2027",
+      "date": "2026-12-20",
+      "place": "Online",
+      "details": "Sunday · 11:30 am IST · IxDF Hyderabad on Zoom · talk by Ravi Tejj, then Q&A · free",
+      "url": "https://ixdf.org/meetups/beyond-the-interface-rethinking-the-role-of-a-designer-in-2027-dec-20th-2026"
+    },
+    {
+      "name": "The Intentional Design Leadership Circle, winter 2027",
+      "date": "2027-01-20",
+      "place": "Online",
+      "details": "Six Wednesdays from 20 Jan · 9:30 pm IST · Jesse James Garrett and Peter Merholz · 20 seats · early bird $649 until 31 Dec",
+      "url": "https://www.eventcreate.com/e/intentional-design-winter-2027"
+    }
+  ],
+  "edition": {
+    "typeface": {
+      "name": "Sistype",
+      "url": "https://github.com/googlefonts/sistype",
+      "by": "Florencia Sisti Michellod, FONTANASISTI",
+      "get": "Free (OFL) on GitHub, now being added to Google Fonts",
+      "pair": "Sistype for captions and on-video text, with Inter for the surrounding interface.",
+      "good_for": "Subtitles, captions, text over video and motion",
+      "note": "A humanist sans built for subtitles, with open counters and wide spacing so letters survive busy moving footage.",
+      "image": "https://ctrl-curious.vercel.app/assets/email/specimens/sistype.jpg"
+    },
+    "learn": [
+      {
+        "kind": "steal",
+        "title": "A citation component spec for AI answers",
+        "url": "https://www.designsystemscollective.com/part-3-what-should-your-ai-show-when-it-cites-a-source-028dbd1e8a28",
+        "intro": "Ryda Rashid's spec turns AI source links from bare numbers into a component people can actually check.",
+        "file": "citation-component.md",
+        "code": "# Citation\nAnatomy\n- Marker: small, right after the claim (number or short site name)\n- Preview: opens on hover, keyboard focus or tap;\n  shows title, site and the supporting passage\n- Source list: under the answer, only sources actually cited,\n  in order of appearance\n\nStates\n- Pending: source still loading, quiet placeholder\n- Linked: source found, preview ready\n- Passage: preview jumps to the exact supporting quote\n- Unavailable: link dead or blocked, said in plain words\n- Grouped: several sources for one claim, one marker with a count\n\nDESIGN.md rule\nNever show a source as a bare number.\nUse Citation, placed next to the claim it supports.",
+        "code_note": "Paste the rule into your DESIGN.md, and use the states as a review checklist.",
+        "meta": "Free · from Design x Machine",
+        "take": "Worth it because people trust cited answers but rarely click the sources.",
+        "links": [
+          {
+            "title": "Part 3: What should your AI show when it cites a source?",
+            "url": "https://www.designsystemscollective.com/part-3-what-should-your-ai-show-when-it-cites-a-source-028dbd1e8a28",
+            "source": "Design Systems Collective",
+            "anchor": "Ryda Rashid's spec"
+          },
+          {
+            "title": "Google users are less likely to click on links when an AI summary appears",
+            "url": "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+            "source": "Pew Research Center",
+            "anchor": "rarely click the sources"
+          }
+        ]
+      },
+      {
+        "kind": "brief",
+        "title": "The eight AI heuristics, and the classics behind them",
+        "url": "https://uxdesignlab.com/insights/eight-heuristics-for-generative-and-agentic-ai-products/",
+        "intro": "Pavel Bukengolts drafted eight heuristics for AI and agent products; Nielsen says most are old rules renamed.",
+        "define": "A review checklist for AI products, each heuristic with a failure mode, a test and a pass mark.",
+        "examples_label": "Where it came from",
+        "examples": [
+          {
+            "name": "UX Design Lab",
+            "text": "The draft framework, from provenance to bounded autonomy to honest progress.",
+            "url": "https://uxdesignlab.com/insights/eight-heuristics-for-generative-and-agentic-ai-products/"
+          },
+          {
+            "name": "Jakob Nielsen",
+            "text": "Maps seven of the eight onto five of his 1994 heuristics.",
+            "url": "https://www.uxtigers.com/post/ux-roundup-20261214"
+          },
+          {
+            "name": "WCAG 1.0",
+            "text": "Where Nielsen traces the eighth, accessibility while the page changes.",
+            "url": "https://www.w3.org/TR/WCAG10/"
+          }
+        ],
+        "tips": [
+          "Put each answer's main source within five seconds' reach.",
+          "Ask for stricter sign-off as an agent's possible damage grows.",
+          "Make stopping a running task faster than restarting it.",
+          "Keep keyboard and screen reader working while answers stream.",
+          "Name the current step in progress, with an honest time."
+        ],
+        "why": "It gives AI reviews shared names for what to check, but the pass marks are still untested.",
+        "take": "Use the eight as a checklist, and learn the classic ten they come from.",
+        "links": [
+          {
+            "title": "Eight heuristics for generative and agentic AI products",
+            "url": "https://uxdesignlab.com/insights/eight-heuristics-for-generative-and-agentic-ai-products/",
+            "source": "UX Design Lab",
+            "anchor": "drafted eight heuristics for AI and agent products"
+          },
+          {
+            "title": "UX roundup, 14 December 2026",
+            "url": "https://www.uxtigers.com/post/ux-roundup-20261214",
+            "source": "UX Tigers",
+            "anchor": "most are old rules renamed"
+          },
+          {
+            "title": "10 heuristics reimagined",
+            "url": "https://www.uxtigers.com/post/10-heuristics-reimagined",
+            "source": "UX Tigers",
+            "anchor": "the classic ten they come from"
+          },
+          {
+            "title": "AI response time",
+            "url": "https://www.uxtigers.com/post/ai-response-time",
+            "source": "UX Tigers",
+            "anchor": "with an honest time"
+          }
+        ]
+      }
+    ]
+  }
+}

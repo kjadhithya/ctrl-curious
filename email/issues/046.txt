@@ -1,0 +1,35 @@
+Ctrl+Curious · Case study edition · Thursday, 17 December 2026 · Issue 046
+View online: https://ctrl-curious.vercel.app/issues/046
+
+Today, in brief
+Figma's agent is getting memory and a model picker (https://www.figma.com/blog/9-figma-agent-updates/). Adobe added a switch that turns generative AI off (https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud) in Photoshop and Lightroom. Arin Bhowmick argues an Approve button is not oversight (https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3), so design where agents stop and ask.
+
+Read
+9 updates that change how you work with the Figma agent: https://www.figma.com/blog/9-figma-agent-updates/
+Expanding choice, control and transparency over generative AI across Creative Cloud: https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud
+Human-in-the-loop AI needs more than an Approve button: https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3
+Keeping a conversation honest: https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29
+AI made our prototypes look finished before anyone decided anything: https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139
+
+How they work
+Figma's design team now prototypes Figma in Figma: https://www.youtube.com/watch?v=qXQ1WzNxicE
+
+Decision toolkit
+Generate the mockup first, or write the rules first?: https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc
+
+Case study
+Behind the scenes: designing Recap 2026: https://leetify.com/blog/behind-the-scenes-designing-recap-2026/
+
+Watch
+Alex Cornell - The prototype that became Muse: https://www.youtube.com/watch?v=2SXW5PuvoiU
+Figma prototyping updates with the agent, motion play options, and transition variables: https://www.youtube.com/watch?v=fGh48uaLH3k
+Meet Cora: your imagination has a new assistant: https://www.youtube.com/watch?v=3GZ951vFSu4
+
+Meet up
+Figma to code workflow for designers (2026-12-19): https://www.uxcommunity.in/
+UX for AI SDLC masterclass (2026-12-19): https://www.meetup.com/xperiencenowbangalore/events/317626422/
+Failures and lessons night (2026-12-19): https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

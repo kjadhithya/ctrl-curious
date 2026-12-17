@@ -1,0 +1,175 @@
+{
+  "issue": 46,
+  "date": "2026-12-17",
+  "title": "Figma's agent gets memory and model choice, and Adobe adds an AI off switch",
+  "dek": "Figma agent updates, Adobe's AI switch, better approval prompts, honest AI answers, Leetify's Recap and Figma's process.",
+  "preheader": "Figma's agent learns your preferences, Adobe lets you switch generative AI off, and how Figma now designs Figma.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/thu/thu_09.jpg",
+  "hero_alt": "Sticky notes on a dotted teal board joined by an ochre connector",
+  "summary": "Figma's agent is getting [memory and a model picker](https://www.figma.com/blog/9-figma-agent-updates/). Adobe added [a switch that turns generative AI off](https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud) in Photoshop and Lightroom. Arin Bhowmick argues [an Approve button is not oversight](https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3), so design where agents stop and ask.",
+  "reads": [
+    {
+      "title": "9 updates that change how you work with the Figma agent",
+      "source": "Figma blog",
+      "url": "https://www.figma.com/blog/9-figma-agent-updates/",
+      "note": "Memory, a model picker and prompt queues arrive, some rolling out over coming weeks."
+    },
+    {
+      "title": "Expanding choice, control and transparency over generative AI across Creative Cloud",
+      "source": "Adobe blog",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "note": "One preference now greys out every generative feature in Photoshop and Lightroom."
+    },
+    {
+      "title": "Human-in-the-loop AI needs more than an Approve button",
+      "source": "UX Collective · Arin Bhowmick",
+      "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3",
+      "note": "Let agents interrupt only when an action is irreversible, costly or affects others."
+    },
+    {
+      "title": "Keeping a conversation honest",
+      "source": "UX Collective · Maurizio Santamicone",
+      "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29",
+      "note": "Four enforced rules that stopped an AI archive from inventing what people said."
+    },
+    {
+      "title": "AI made our prototypes look finished before anyone decided anything",
+      "source": "UX Collective · Hoang Nguyen",
+      "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139",
+      "note": "A head of product blind-tests AI prototypes built with and without team rules."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Alex Cornell - The prototype that became Muse",
+      "channel": "Dive Club",
+      "id": "2SXW5PuvoiU",
+      "note": "New this week: Meta's design director walks from his first prototype to the shipped agent."
+    },
+    {
+      "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
+      "channel": "Figma",
+      "id": "fGh48uaLH3k",
+      "note": "Figma shows the agent wiring up prototypes, plus new motion and transition controls."
+    },
+    {
+      "title": "Meet Cora: your imagination has a new assistant",
+      "channel": "Canva",
+      "id": "3GZ951vFSu4",
+      "note": "Canva's new single agent builds whole projects that stay fully editable."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Figma to code workflow for designers",
+      "date": "2026-12-19",
+      "place": "Bengaluru",
+      "details": "Saturday · 10 am to 1 pm · UX Community India · RSVP, limited spots",
+      "url": "https://www.uxcommunity.in/"
+    },
+    {
+      "name": "UX for AI SDLC masterclass",
+      "date": "2026-12-19",
+      "place": "Online",
+      "details": "Saturday · 3 pm IST · 90 minutes · UX for AI Bengaluru with Dreamworx · free",
+      "url": "https://www.meetup.com/xperiencenowbangalore/events/317626422/"
+    },
+    {
+      "name": "Failures and lessons night",
+      "date": "2026-12-19",
+      "place": "Online",
+      "details": "Saturday · 6:30 pm IST · IxDF Bengaluru",
+      "url": "https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026"
+    }
+  ],
+  "edition": {
+    "case": {
+      "title": "Behind the scenes: designing Recap 2026",
+      "url": "https://leetify.com/blog/behind-the-scenes-designing-recap-2026/",
+      "studio": "Leetify design team, written by designer Erin Logan",
+      "client": "Leetify",
+      "note": "A yearly stats recap risked repeating itself, so the team swapped one long scroll for a slideshow."
+    },
+    "learn": [
+      {
+        "kind": "people",
+        "title": "Figma's design team now prototypes Figma in Figma",
+        "url": "https://www.youtube.com/watch?v=qXQ1WzNxicE",
+        "person": {
+          "name": "Noah Levin",
+          "role": "VP of Design, Figma",
+          "initials": "NL"
+        },
+        "intro": "Noah Levin says the bottleneck has moved from making things to deciding what to make.",
+        "steps": [
+          "Build a working prototype of a feature before building it.",
+          "Keep the spec on the canvas beside the design.",
+          "Ask the agent to summarise the team's prototypes."
+        ],
+        "source_line": "From Dive Club with Ridd · our takeaways from the episode",
+        "take": "Say how finished an idea is before a crit, so polish isn't mistaken for a decision.",
+        "links": [
+          {
+            "title": "Noah Levin - The new way Figma builds Figma (in Figma)",
+            "url": "https://www.youtube.com/watch?v=qXQ1WzNxicE",
+            "source": "Dive Club",
+            "anchor": "deciding what to make"
+          },
+          {
+            "title": "Introducing Specs: Markdown as a medium",
+            "url": "https://www.figma.com/blog/introducing-figma-specs/",
+            "source": "Figma blog",
+            "anchor": "Keep the spec on the canvas"
+          }
+        ]
+      },
+      {
+        "kind": "decision",
+        "title": "Generate the mockup first, or write the rules first?",
+        "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc",
+        "intro": "Mathieu Poli found the AI's first mockup anchors a team, and cleaning it up later barely helps.",
+        "columns": [
+          {
+            "label": "Explore rough drafts when",
+            "items": [
+              "The goal is still unclear",
+              "You need several directions side by side",
+              "Grey boxes can answer the question"
+            ]
+          },
+          {
+            "label": "Write rules first when",
+            "items": [
+              "You know what the screen must let people do",
+              "You're designing a whole app, not one piece",
+              "Real native components exist to hand over"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "name": "Poli's daycare app test",
+            "text": "Up-front rules were followed 4.7 of 5 times; a de-slop prompt managed 0.8.",
+            "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc"
+          }
+        ],
+        "rule": "Once a draft shows you the direction, write down what it taught you and start again.",
+        "take": "Pair it with Hoang Nguyen's warning that polished prototypes hide undecided questions.",
+        "links": [
+          {
+            "title": "Temp love: why de-slopping comes too late",
+            "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc",
+            "source": "UX Collective",
+            "anchor": "the AI's first mockup anchors a team"
+          },
+          {
+            "title": "AI made our prototypes look finished before anyone decided anything",
+            "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139",
+            "source": "UX Collective",
+            "anchor": "polished prototypes hide undecided questions"
+          }
+        ]
+      }
+    ]
+  }
+}

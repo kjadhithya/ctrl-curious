@@ -1,0 +1,36 @@
+Ctrl+Curious · Weekend edition · Friday, 18 December 2026 · Issue 047
+View online: https://ctrl-curious.vercel.app/issues/047
+
+Today, in brief
+Paper shipped components that stay linked to your code (https://paper.design/blog/components), built for designers working with agents. Figma put its live canvas inside ChatGPT (https://www.figma.com/blog/figma-plugin-in-chatgpt/). And Figma's own advice on stopping design-system drift (https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/) explains why agents only reuse what you document.
+
+Read
+Components in Paper, for you and your agent: https://paper.design/blog/components
+Explore, design, and build with the Figma plugin in ChatGPT: https://www.figma.com/blog/figma-plugin-in-chatgpt/
+How to prevent drift in your design system: https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/
+The mind that doesn't ask permission: https://uxmag.com/articles/the-mind-that-doesnt-ask-permission
+Smarter splits, better work: https://www.diabrowser.com/changelog/mac/1-62-0
+
+Power-up
+oil-ui makes your coding agent explore distinct directions before it builds: https://github.com/oil-oil/oil-ui
+
+Inspiration shelf
+A welcoming dot-pattern identity and posters for Kettle's Yard at 70 (DNCO, for Kettle's Yard): https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/
+Orbit, Linear's new home for running coding agents and reviewing their changes (Linear): https://linear.app/changelog/2026-12-17-orbit-launches
+A yearly recap where every stat copies as an image and your data becomes a wallpaper (Raycast Wrapped 2026, Raycast 2.17): https://www.raycast.com/changelog/macos/2-17
+
+Weekend watchlist
+I hated GPT-6.2. GPT-6.3 Astra changed my mind.: https://www.youtube.com/watch?v=L5Hz5RimWWY
+UX context design: https://www.youtube.com/watch?v=14oroWWe118
+Paper components: the exploration of design with the power of code: https://www.youtube.com/watch?v=IJvi3uWt5jw
+The best logos land like a joke: https://www.youtube.com/watch?v=e9i20Mw3P1k
+How Google overcame innovators dilemma | Inside Google's successful new AI strategy: https://www.youtube.com/watch?v=fWtz2rP38vs
+
+Meet up
+Failures and lessons night (2026-12-19): https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026
+ICoRD'27, International Conference on Research into Design (2027-01-06): https://www.descin.in/icord27
+NN/g January live online UX training (2027-01-19): https://www.nngroup.com/training/january/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

@@ -1,0 +1,152 @@
+{
+  "issue": 47,
+  "date": "2026-12-18",
+  "title": "Paper adds code-synced components and Figma's canvas comes to ChatGPT",
+  "dek": "Paper components, Figma in ChatGPT, design-system drift, Dia's new splits, five weekend videos and the oil-ui skill.",
+  "preheader": "Paper's components stay linked to your codebase, Figma's canvas lands in ChatGPT, and five videos for the weekend.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/fri/fri_02.jpg",
+  "hero_alt": "A cascade of too many pixel browser windows",
+  "summary": "Paper shipped [components that stay linked to your code](https://paper.design/blog/components), built for designers working with agents. Figma put [its live canvas inside ChatGPT](https://www.figma.com/blog/figma-plugin-in-chatgpt/). And Figma's own advice on [stopping design-system drift](https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/) explains why agents only reuse what you document.",
+  "reads": [
+    {
+      "title": "Components in Paper, for you and your agent",
+      "source": "Paper blog",
+      "url": "https://paper.design/blog/components",
+      "note": "Paper components get props, slots and overrides, and agents keep them synced with code."
+    },
+    {
+      "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+      "source": "Figma blog",
+      "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+      "note": "Edit the live canvas and write specs from ChatGPT, then hand both to build."
+    },
+    {
+      "title": "How to prevent drift in your design system",
+      "source": "Figma blog · TJ Pitre",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "note": "Document five layers of context so agents reuse components instead of hardcoding values."
+    },
+    {
+      "title": "The mind that doesn't ask permission",
+      "source": "UX Magazine · Päivi Salminen",
+      "url": "https://uxmag.com/articles/the-mind-that-doesnt-ask-permission",
+      "note": "Find where defaults quietly work against users, since asking them comes too late."
+    },
+    {
+      "title": "Smarter splits, better work",
+      "source": "Dia changelog",
+      "url": "https://www.diabrowser.com/changelog/mac/1-62-0",
+      "note": "Dia reworks split view so pages, chats and notes share one workspace."
+    }
+  ],
+  "watch": [
+    {
+      "title": "I hated GPT-6.2. GPT-6.3 Astra changed my mind.",
+      "channel": "How I AI",
+      "id": "L5Hz5RimWWY",
+      "note": "Claire Vo tests the new model on front-end QA, animation and its creative defaults."
+    },
+    {
+      "title": "UX context design",
+      "channel": "NNgroup",
+      "id": "14oroWWe118",
+      "note": "New this week: turn research into context that steers AI-generated designs."
+    },
+    {
+      "title": "Paper components: the exploration of design with the power of code",
+      "channel": "Paper Design",
+      "id": "IJvi3uWt5jw",
+      "note": "A quick look at this week's components launch, synced with real code."
+    },
+    {
+      "title": "The best logos land like a joke",
+      "channel": "Design Better",
+      "id": "e9i20Mw3P1k",
+      "note": "A short, light clip on why a great mark works like a punchline."
+    },
+    {
+      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
+      "channel": "Lenny's Podcast",
+      "id": "fWtz2rP38vs",
+      "note": "Gemini's post-training lead covers how Google's designers help teach the model design."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Failures and lessons night",
+      "date": "2026-12-19",
+      "place": "Online",
+      "details": "Saturday · 6:30 pm IST · IxDF Bengaluru",
+      "url": "https://ixdf.org/meetups/failures-and-lessons-nignt-dec-19th-2026"
+    },
+    {
+      "name": "ICoRD'27, International Conference on Research into Design",
+      "date": "2027-01-06",
+      "place": "Bengaluru",
+      "details": "6 to 9 January · IISc · Department of Design and Manufacturing",
+      "url": "https://www.descin.in/icord27"
+    },
+    {
+      "name": "NN/g January live online UX training",
+      "date": "2027-01-19",
+      "place": "Online",
+      "details": "19 Jan to 1 Feb · Nielsen Norman Group · courses on designing AI experiences and context engineering · paid",
+      "url": "https://www.nngroup.com/training/january/"
+    }
+  ],
+  "edition": {
+    "shelf": [
+      {
+        "title": "A welcoming dot-pattern identity and posters for Kettle's Yard at 70",
+        "credit": "DNCO, for Kettle's Yard",
+        "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/"
+      },
+      {
+        "title": "Orbit, Linear's new home for running coding agents and reviewing their changes",
+        "credit": "Linear",
+        "url": "https://linear.app/changelog/2026-12-17-orbit-launches"
+      },
+      {
+        "title": "A yearly recap where every stat copies as an image and your data becomes a wallpaper",
+        "credit": "Raycast Wrapped 2026, Raycast 2.17",
+        "url": "https://www.raycast.com/changelog/macos/2-17"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "install",
+        "title": "oil-ui makes your coding agent explore distinct directions before it builds",
+        "url": "https://github.com/oil-oil/oil-ui",
+        "intro": "oil-ui is a free design skill for Claude Code, Codex and other agents, with 2,400 GitHub stars.",
+        "skill": {
+          "name": "oil-ui",
+          "by": "oil-oil",
+          "cost": "Free, MIT licence"
+        },
+        "changes": [
+          "Studies two or three peer products before designing.",
+          "Turns words like premium into type, spacing and colour choices.",
+          "Builds two or three directions on one comparison page.",
+          "Checks finished pages in desktop and mobile screenshots."
+        ],
+        "install": [
+          {
+            "where": "Claude Code, Codex and other agents",
+            "how": "Run the maker's install command in your project.",
+            "code": "npx skills add oil-oil/oil-ui"
+          }
+        ],
+        "try": "Ask it to explore a few directions for your booking page and build previews.",
+        "take": "It checks for updates every 10 minutes; set OIL_NO_UPDATE_CHECK=1 to stop that.",
+        "links": [
+          {
+            "title": "oil-ui on GitHub",
+            "url": "https://github.com/oil-oil/oil-ui",
+            "source": "GitHub",
+            "anchor": "a free design skill"
+          }
+        ]
+      }
+    ]
+  }
+}

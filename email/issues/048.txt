@@ -1,0 +1,37 @@
+Ctrl+Curious · Week ahead edition · Monday, 21 December 2026 · Issue 048
+View online: https://ctrl-curious.vercel.app/issues/048
+
+Today, in brief
+Figma is closing Figma Sites on 1 February (https://webdesignerdepot.com/figma-is-killing-figma-sites-less-than-two-years-after-launching-it/) and moving sites to Make. Claude now takes dictation in almost any app (https://claude.com/blog/talk-instead-of-type). This week's skill is Nielsen on why instant AI answers get judged as lazy (https://www.uxtigers.com/post/ux-roundup-20261218).
+
+Read
+Figma is killing Figma Sites less than two years after launching it: https://webdesignerdepot.com/figma-is-killing-figma-sites-less-than-two-years-after-launching-it/
+Talk instead of type with Claude in more apps and languages: https://claude.com/blog/talk-instead-of-type
+Top 10 UX articles of 2026: https://www.nngroup.com/articles/top-articles-2026/
+The accessibility problem you think you don't have: https://uxmag.com/articles/the-accessibility-problem-you-think-you-dont-have
+Thinking Machines opens Inkling Interaction playground: https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/
+
+Skill of the week
+Pace AI answers so speed doesn't read as laziness: https://www.uxtigers.com/post/ux-roundup-20261218
+
+Prompt of the week
+Get accessible UI from the prompt, not a fix later: https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/
+
+This week in design
+Wednesday · Meetup · IxDF Kerala asks whether AI is costing design its human touch, online (3 pm IST): https://ixdf.org/meetups/ai-are-we-losing-the-human-touch-life-is-easier-but-is-it-better-dec-23rd-2026
+Wednesday · Deadline · Entries close for the afaqs! DIGIES Awards 2027, with design, CX and generative AI categories: https://www.afaqs.com/afaqs-live-events/entries-closing-soon-afaqs-digies-awards-2027-12871739
+Wednesday · Livestream · zeroheight's Design Systems WTF asks what changes for design systems in 2027 (9:30 pm IST): https://zeroheight.com/webinars/
+
+Watch
+How to build community riffs with code layers | Figma on Figma: https://www.youtube.com/watch?v=w2DN3XhUO5w
+What's new in the Webflow MCP: audits, component slots, backups and more: https://www.youtube.com/watch?v=5b556TXTY6A
+Why your AI agents shouldn't agree with you, with Sridhar Ramaswamy: https://www.youtube.com/watch?v=I3ezkoSEebg
+
+Meet up
+Design unboxed: reflections on 2026 and signals for 2027 (2027-01-13): https://ixdf.org/meetups/design-unboxed-reflections-on-2026-and-signals-for-2027-jan-13th-2027
+DS:Live: Oliver Schöndorfer on why bad typography kills UX (2027-01-14): https://zeroheight.com/webinars/
+2026 UXPA salary survey: are UX salaries rising? (2027-01-27): https://uxpa.org/upcoming-webinars/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

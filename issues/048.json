@@ -1,0 +1,161 @@
+{
+  "issue": 48,
+  "date": "2026-12-21",
+  "title": "Figma shuts down Sites, and Claude lets you dictate into any app",
+  "dek": "Figma Sites closes, Claude quick write, NN/g's year, pacing AI answers, three videos, three events.",
+  "preheader": "Figma Sites goes offline on 1 February, Claude takes dictation anywhere, and why instant AI answers feel lazy.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/mon/mon_04.jpg",
+  "hero_alt": "Mountains drawn as a line chart, with a sun and a height label at the peak",
+  "summary": "Figma is [closing Figma Sites on 1 February](https://webdesignerdepot.com/figma-is-killing-figma-sites-less-than-two-years-after-launching-it/) and moving sites to Make. Claude [now takes dictation in almost any app](https://claude.com/blog/talk-instead-of-type). This week's skill is Nielsen on [why instant AI answers get judged as lazy](https://www.uxtigers.com/post/ux-roundup-20261218).",
+  "reads": [
+    {
+      "title": "Figma is killing Figma Sites less than two years after launching it",
+      "source": "Webdesigner Depot",
+      "url": "https://webdesignerdepot.com/figma-is-killing-figma-sites-less-than-two-years-after-launching-it/",
+      "note": "Sites go offline on 1 February, and Make's migrator may not match your layouts."
+    },
+    {
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "source": "Claude blog",
+      "url": "https://claude.com/blog/talk-instead-of-type",
+      "note": "Hold a key to dictate or rewrite text in almost any desktop app."
+    },
+    {
+      "title": "Top 10 UX articles of 2026",
+      "source": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/top-articles-2026/",
+      "note": "The year's most-read research shows where attention went: AI, chatbots and design jobs."
+    },
+    {
+      "title": "The accessibility problem you think you don't have",
+      "source": "UX Magazine · Pavel Bukengolts",
+      "url": "https://uxmag.com/articles/the-accessibility-problem-you-think-you-dont-have",
+      "note": "Treat accessibility as debt in your definition of done, not a late audit."
+    },
+    {
+      "title": "Thinking Machines opens Inkling Interaction playground",
+      "source": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/",
+      "note": "Try a model that listens, watches and talks at the same time."
+    }
+  ],
+  "watch": [
+    {
+      "title": "How to build community riffs with code layers | Figma on Figma",
+      "channel": "Figma",
+      "id": "w2DN3XhUO5w",
+      "note": "Figma's own team builds a feature with code layers and MCP, as Sites winds down."
+    },
+    {
+      "title": "What's new in the Webflow MCP: audits, component slots, backups and more",
+      "channel": "Webflow",
+      "id": "5b556TXTY6A",
+      "note": "AI agents can now audit, back up and edit component slots in your Webflow site."
+    },
+    {
+      "title": "Why your AI agents shouldn't agree with you, with Sridhar Ramaswamy",
+      "channel": "Canva",
+      "id": "I3ezkoSEebg",
+      "note": "Snowflake's CEO on agents that push back, a pattern worth designing into AI features."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Design unboxed: reflections on 2026 and signals for 2027",
+      "date": "2027-01-13",
+      "place": "Online",
+      "details": "Wednesday · 11 pm IST · IxDF London",
+      "url": "https://ixdf.org/meetups/design-unboxed-reflections-on-2026-and-signals-for-2027-jan-13th-2027"
+    },
+    {
+      "name": "DS:Live: Oliver Schöndorfer on why bad typography kills UX",
+      "date": "2027-01-14",
+      "place": "Online",
+      "details": "Thursday · 9:30 pm IST · zeroheight",
+      "url": "https://zeroheight.com/webinars/"
+    },
+    {
+      "name": "2026 UXPA salary survey: are UX salaries rising?",
+      "date": "2027-01-27",
+      "place": "Online",
+      "details": "Wednesday · 10:30 pm IST · UXPA with Jeff Sauro and Jim Lewis of MeasuringU · free",
+      "url": "https://uxpa.org/upcoming-webinars/"
+    }
+  ],
+  "edition": {
+    "week": [
+      {
+        "when": "Wednesday · Meetup",
+        "title": "IxDF Kerala asks whether AI is costing design its human touch, online (3 pm IST)",
+        "url": "https://ixdf.org/meetups/ai-are-we-losing-the-human-touch-life-is-easier-but-is-it-better-dec-23rd-2026"
+      },
+      {
+        "when": "Wednesday · Deadline",
+        "title": "Entries close for the afaqs! DIGIES Awards 2027, with design, CX and generative AI categories",
+        "url": "https://www.afaqs.com/afaqs-live-events/entries-closing-soon-afaqs-digies-awards-2027-12871739"
+      },
+      {
+        "when": "Wednesday · Livestream",
+        "title": "zeroheight's Design Systems WTF asks what changes for design systems in 2027 (9:30 pm IST)",
+        "url": "https://zeroheight.com/webinars/"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "skill",
+        "title": "Pace AI answers so speed doesn't read as laziness",
+        "url": "https://www.uxtigers.com/post/ux-roundup-20261218",
+        "intro": "In a study Nielsen covers, one AI answer won 57% of votes when streamed but 29% when instant.",
+        "steps": [
+          "Show the first words at once; never add fake delay.",
+          "Reveal the rest at a readable pace.",
+          "Give power users a show-all control.",
+          "Track follow-up questions, not preference votes."
+        ],
+        "take": "Audit your loading states this week for spinners that pretend to think.",
+        "links": [
+          {
+            "title": "UX Roundup: depressed by AI? Fast AI seen as lazy",
+            "url": "https://www.uxtigers.com/post/ux-roundup-20261218",
+            "source": "UX Tigers",
+            "anchor": "won 57% of votes when streamed"
+          }
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Get accessible UI from the prompt, not a fix later",
+        "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+        "intro": "Eleanor Hecks shows AI code repeats inaccessible patterns, and checkers catch only up to 40% of issues.",
+        "tool": "Any AI coding assistant",
+        "code": "You are building [component or screen] for [product] in [framework].\n\nAccessibility rules, non-negotiable:\n1. Use native elements: button, a, label, input. No clickable divs or spans.\n2. Link every form field to a visible label.\n3. Give images descriptive alt text; decorative images get an empty alt.\n4. Skip ARIA wherever a native element already does the job.\n5. Spell out keyboard behaviour: Tab order, Enter and Space, Esc to close, and where focus goes next.\n6. Meet WCAG 2.2 AA contrast for text and controls.\n\nAfter the code, list each rule and how you met it, then list what I should still test by hand with a keyboard and a screen reader.",
+        "code_note": "Save it as a project rule, then still test with Tab, Shift+Tab and Esc.",
+        "columns": [
+          {
+            "label": "Use it for",
+            "items": [
+              "Vibe-coded prototypes headed to user tests",
+              "Team-wide rules for AI coding tools"
+            ]
+          },
+          {
+            "label": "Not for",
+            "items": [
+              "Skipping the keyboard and screen-reader pass",
+              "Signing off WCAG compliance"
+            ]
+          }
+        ],
+        "take": "The prompt is our adaptation of the article's rules, not its wording.",
+        "links": [
+          {
+            "title": "The accessibility debt of vibe coding",
+            "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+            "source": "Smashing Magazine",
+            "anchor": "checkers catch only up to 40% of issues"
+          }
+        ]
+      }
+    ]
+  }
+}

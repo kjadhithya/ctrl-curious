@@ -1,0 +1,32 @@
+Ctrl+Curious · Tools edition · Tuesday, 22 December 2026 · Issue 049
+View online: https://ctrl-curious.vercel.app/issues/049
+
+Today, in brief
+Framer's ChatGPT plugin now builds and publishes sites from chat (https://www.framer.com/updates/chatgpt-plugin). Figma's agent takes requests inside Slack threads (https://help.figma.com/hc/en-us/articles/41842203241623), and X shipped Liquid Glass to every iPhone user (https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/).
+
+Tool of the day
+Framer plugin for ChatGPT and Codex: https://www.framer.com/updates/chatgpt-plugin
+
+Read
+X rolls out its Liquid Glass redesign to everyone on iPhone: https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/
+UX Roundup: Merry Christmas: https://www.uxtigers.com/post/ux-roundup-20261221
+The rules we cite but never read: https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801
+Lovable now lets you vibe-code native iOS and Android apps: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+Design Leadership Summit 2026: design's unfinished business: https://www.jessicafan.ca/blog/2026/12/17/designleadershipsummit2026
+
+Tool to master
+Figma's agent in Slack: turn a feedback thread into design changes: https://help.figma.com/hc/en-us/articles/41842203241623
+
+Watch
+Framer MCP: build with ChatGPT and Codex: https://www.youtube.com/watch?v=uv7gN-8uhZ4
+Find the sludge: designing easier decisions (feat. Tanner Kohler, NN/G): https://www.youtube.com/watch?v=FgRJtiGqfbQ
+Pixel-perfect design doesn't convert: designing for marketplaces: https://www.youtube.com/watch?v=Numc0pT-eSg
+
+Meet up
+DS:Live: Oliver Schöndorfer on why bad typography kills UX (2027-01-14): https://zeroheight.com/webinars/
+NN/g January live online UX training (2027-01-19): https://www.nngroup.com/training/january/
+2026 UXPA salary survey: are UX salaries rising? (2027-01-27): https://uxpa.org/upcoming-webinars/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

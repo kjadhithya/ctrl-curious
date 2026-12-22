@@ -1,0 +1,128 @@
+{
+  "issue": 49,
+  "date": "2026-12-22",
+  "title": "Framer sites can now be built from ChatGPT, and X ships Liquid Glass",
+  "dek": "Framer in ChatGPT, Figma's agent in Slack, X's floating tab bar, research methods employers want, three videos.",
+  "preheader": "Framer builds sites from ChatGPT, Figma's agent works in Slack, and X floats its tab bar on iPhone.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/tue/tue_10.jpg",
+  "hero_alt": "A cursor mid-click, the click spreading out in rings",
+  "summary": "Framer's [ChatGPT plugin now builds and publishes sites from chat](https://www.framer.com/updates/chatgpt-plugin). Figma's agent [takes requests inside Slack threads](https://help.figma.com/hc/en-us/articles/41842203241623), and [X shipped Liquid Glass to every iPhone user](https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/).",
+  "reads": [
+    {
+      "title": "X rolls out its Liquid Glass redesign to everyone on iPhone",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
+      "note": "The tab bar now floats over posts and shrinks to two buttons as you scroll."
+    },
+    {
+      "title": "UX Roundup: Merry Christmas",
+      "source": "UX Tigers · Jakob Nielsen",
+      "url": "https://www.uxtigers.com/post/ux-roundup-20261221",
+      "note": "A study of 3,719 job ads shows which research methods employers actually ask for."
+    },
+    {
+      "title": "The rules we cite but never read",
+      "source": "UX Collective · Takuma Kakehi",
+      "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801",
+      "note": "Why rules like seven items and three clicks deserve a look at their sources."
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "note": "Prompts now become native Expo apps you can test on a phone and submit."
+    },
+    {
+      "title": "Design Leadership Summit 2026: design's unfinished business",
+      "source": "Jessica Fan",
+      "url": "https://www.jessicafan.ca/blog/2026/12/17/designleadershipsummit2026",
+      "note": "Sketchnotes on leading teams when AI makes competence cheap and judgment scarce."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Framer MCP: build with ChatGPT and Codex",
+      "channel": "Framer",
+      "id": "uv7gN-8uhZ4",
+      "note": "Framer's own look at an agent editing the canvas, CMS and publishing from chat."
+    },
+    {
+      "title": "Find the sludge: designing easier decisions (feat. Tanner Kohler, NN/G)",
+      "channel": "NNgroup",
+      "id": "FgRJtiGqfbQ",
+      "note": "How to cut decision friction without sliding into deceptive patterns."
+    },
+    {
+      "title": "Pixel-perfect design doesn't convert: designing for marketplaces",
+      "channel": "Hatch Conference",
+      "id": "Numc0pT-eSg",
+      "note": "GetYourGuide's UX director shares a design maturity model and a strategy framework."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "DS:Live: Oliver Schöndorfer on why bad typography kills UX",
+      "date": "2027-01-14",
+      "place": "Online",
+      "details": "Thursday · 9:30 pm IST · zeroheight",
+      "url": "https://zeroheight.com/webinars/"
+    },
+    {
+      "name": "NN/g January live online UX training",
+      "date": "2027-01-19",
+      "place": "Online",
+      "details": "19 Jan to 1 Feb · 9:30 pm IST · Nielsen Norman Group · paid",
+      "url": "https://www.nngroup.com/training/january/"
+    },
+    {
+      "name": "2026 UXPA salary survey: are UX salaries rising?",
+      "date": "2027-01-27",
+      "place": "Online",
+      "details": "Wednesday · 10:30 pm IST · UXPA with Jeff Sauro and Jim Lewis of MeasuringU · free",
+      "url": "https://uxpa.org/upcoming-webinars/"
+    }
+  ],
+  "edition": {
+    "tool": {
+      "name": "Framer plugin for ChatGPT and Codex",
+      "url": "https://www.framer.com/updates/chatgpt-plugin",
+      "what": "It lets ChatGPT or Codex start, edit and publish a Framer site from chat, with changes live on the canvas. It is best for quick landing pages and CMS edits without opening Framer.",
+      "meta": "ChatGPT and Codex · needs a Framer account"
+    },
+    "learn": [
+      {
+        "kind": "tool",
+        "title": "Figma's agent in Slack: turn a feedback thread into design changes",
+        "url": "https://help.figma.com/hc/en-us/articles/41842203241623",
+        "intro": "Mention @Figma in a Slack thread and the agent edits files using the conversation as input.",
+        "steps": [
+          "If the app predates November, ask an admin to reauthorise it.",
+          "Connect your account under Agents and tools, then Apps.",
+          "Mention @Figma with a file link to apply the thread's feedback.",
+          "Ask it to turn a thread into a FigJam board or spec."
+        ],
+        "take": "Replies are visible to the whole thread, so brief it in a private channel (our advice). It uses AI credits, and skills and connectors don't run in Slack.",
+        "links": [
+          {
+            "title": "Work with the Figma agent in Slack",
+            "url": "https://help.figma.com/hc/en-us/articles/41842203241623",
+            "source": "Figma Help",
+            "anchor": "Mention @Figma with a file link"
+          },
+          {
+            "title": "Figma's agent is now in Slack",
+            "url": "https://releases.fru.dev/releases/figma-2026-12-16-figma-s-agent-is-now-in-slack",
+            "source": "Figma release notes, via fru.dev",
+            "anchor": "turn a thread into a FigJam board"
+          },
+          {
+            "title": "Figma for Slack",
+            "url": "https://slack.com/marketplace/A01N2QYSA81-figma-and-figjam",
+            "source": "Slack Marketplace",
+            "anchor": "ask an admin to reauthorise it"
+          }
+        ]
+      }
+    ]
+  }
+}

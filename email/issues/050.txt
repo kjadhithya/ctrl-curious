@@ -1,0 +1,34 @@
+Ctrl+Curious · Type edition · Wednesday, 23 December 2026 · Issue 050
+View online: https://ctrl-curious.vercel.app/issues/050
+
+Today, in brief
+Outside Big Tech, companies are cutting chief design officers (https://fortune.com/2026/12/17/big-tech-hiring-chief-design-officers-ai-era/). WhatsApp is testing a chat bar that widens as you type (https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-ios/), and iOS 27.3's StandBy redesign quietly dropped some loved faces (https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/).
+
+Read
+Companies are cutting chief design officers. The exception? Big Tech: https://fortune.com/2026/12/17/big-tech-hiring-chief-design-officers-ai-era/
+UX research in 2026: the 10 biggest moments: https://jyothiwrites.substack.com/p/2026-ux-research-biggest-moments
+iOS 27.3's StandBy redesign leaves users missing these clock faces: https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/
+WhatsApp is rolling out a redesigned chat bar on iOS: https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-ios/
+Android's file picker is finally getting a Material 3 Expressive redesign: https://www.androidauthority.com/android-file-picker-material-3-express-redesign-android-canary-3747008/
+
+Steal this
+A design checklist for leaders in the AI era: https://businessvalueofdesign.org/
+
+10-minute brief
+focusgroup: one Tab stop for a whole toolbar: https://chrome.dev/css-wrapped-2026/#focusgroup
+
+Typeface spotlight
+Metropolitan Line: https://github.com/google/fonts/tree/main/ofl/metropolitanline
+
+Watch
+Why AI is silently making everyone a creator: https://www.youtube.com/watch?v=jYb8SDka3aw
+Ben Hylak: practical futurist: https://www.youtube.com/watch?v=vqETA-FJUZE
+5 ways to use Claude in Webflow: https://www.youtube.com/watch?v=NU_C0S4jUYY
+
+Meet up
+Into Design Systems: AI design online jam (2027-01-19): https://luma.com/ai-design-jam-jan
+Circle Live: state of the web design industry 2027 (2027-01-27): https://luma.com/circle-live-046
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

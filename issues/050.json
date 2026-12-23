@@ -1,0 +1,170 @@
+{
+  "issue": 50,
+  "date": "2026-12-23",
+  "title": "Big firms cut chief design officers, and WhatsApp widens its chat bar",
+  "dek": "Design leadership cuts, UX research's year, StandBy and WhatsApp redesigns, Johnston's type open-sourced, and focusgroup explained.",
+  "preheader": "Fewer chief design officers outside Big Tech, WhatsApp's wider chat bar, and Johnston's Underground type, free.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/wed/wed_05.jpg",
+  "hero_alt": "An outline g in Playfair Display with baseline, x-height and descender guides",
+  "summary": "Outside Big Tech, [companies are cutting chief design officers](https://fortune.com/2026/12/17/big-tech-hiring-chief-design-officers-ai-era/). WhatsApp is testing [a chat bar that widens as you type](https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-ios/), and iOS 27.3's [StandBy redesign quietly dropped some loved faces](https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/).",
+  "reads": [
+    {
+      "title": "Companies are cutting chief design officers. The exception? Big Tech",
+      "source": "Fortune · Nicholas Gordon",
+      "url": "https://fortune.com/2026/12/17/big-tech-hiring-chief-design-officers-ai-era/",
+      "note": "Top companies with a senior design leader fell from 40 to 24, outside Big Tech."
+    },
+    {
+      "title": "UX research in 2026: the 10 biggest moments",
+      "source": "Research Loop · Jyothi Venkat",
+      "url": "https://jyothiwrites.substack.com/p/2026-ux-research-biggest-moments",
+      "note": "Research moved into design and AI evals, so check AI themes against raw quotes."
+    },
+    {
+      "title": "iOS 27.3's StandBy redesign leaves users missing these clock faces",
+      "source": "9to5Mac · Zac Hall",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
+      "note": "New faces arrived, but loved ones vanished: a lesson in what removal costs."
+    },
+    {
+      "title": "WhatsApp is rolling out a redesigned chat bar on iOS",
+      "source": "WABetaInfo",
+      "url": "https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-ios/",
+      "note": "Typing stretches the text field full width and moves shortcuts to a row below."
+    },
+    {
+      "title": "Android's file picker is finally getting a Material 3 Expressive redesign",
+      "source": "Android Authority · Akshay Gangwar",
+      "url": "https://www.androidauthority.com/android-file-picker-material-3-express-redesign-android-canary-3747008/",
+      "note": "The picker becomes a bottom sheet with Suggested and Browse tabs, like the photo picker."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Why AI is silently making everyone a creator",
+      "channel": "Lenny's Podcast",
+      "id": "jYb8SDka3aw",
+      "note": "Suno's product chief, once Snap's head of design, on the product rules AI broke."
+    },
+    {
+      "title": "Ben Hylak: practical futurist",
+      "channel": "First of Kind",
+      "id": "vqETA-FJUZE",
+      "note": "A former Vision Pro designer on starting from chat and changing only what breaks."
+    },
+    {
+      "title": "5 ways to use Claude in Webflow",
+      "channel": "Webflow",
+      "id": "NU_C0S4jUYY",
+      "note": "Claude turns a Figma design into an editable Webflow page, animation and CMS."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "Into Design Systems: AI design online jam",
+      "date": "2027-01-19",
+      "place": "Online",
+      "details": "Tuesday · 11:30 pm IST · Into Design Systems · AI workflows and agentic design systems",
+      "url": "https://luma.com/ai-design-jam-jan"
+    },
+    {
+      "name": "Circle Live: state of the web design industry 2027",
+      "date": "2027-01-27",
+      "place": "Online",
+      "details": "Wednesday · 11:30 pm IST · Squarespace Circle · free",
+      "url": "https://luma.com/circle-live-046"
+    }
+  ],
+  "edition": {
+    "typeface": {
+      "name": "Metropolitan Line",
+      "url": "https://github.com/google/fonts/tree/main/ofl/metropolitanline",
+      "by": "Cyreal, Alexei Vanyashin and Michael Voronin",
+      "get": "Free (OFL), in the Google Fonts library repository",
+      "pair": "Metropolitan Line for signage-style headings, with Inter for body text.",
+      "good_for": "Wayfinding, headings, transit and civic interfaces",
+      "note": "An open-source take on Edward Johnston's 1916 London Underground face, built from Railway Sans; one regular weight for now.",
+      "image": "https://ctrl-curious.vercel.app/assets/email/specimens/metropolitanline.jpg"
+    },
+    "learn": [
+      {
+        "kind": "steal",
+        "title": "A design checklist for leaders in the AI era",
+        "url": "https://businessvalueofdesign.org/",
+        "intro": "Benedict Sheppard's new report ends with design actions for CEOs, design leaders and designers.",
+        "file": "design-actions-ai.md",
+        "code": "# Design actions for the AI era\n\nFor design leaders\n- Set a quality bar people can feel\n- Know an 80% AI draft from finished work\n- Speak margin and capital; work as a peer to engineering and finance\n- Shape AI's role in your product and process before the CTO does\n- Plan for junior designers who manage agents\n\nFor designers\n- Spend more time framing the question up front\n- Use AI to diverge widely: forty concepts, not three\n- Bring the judgement that turns 80% work into a product\n- Lead agents rather than compete with them\n\nFor your CEO\n- Tie part of executive pay to customer satisfaction against rivals\n- Judge AI programmes on user and business outcomes, not agents deployed",
+        "code_note": "Bring it to your next leadership review and pick one line per group to act on.",
+        "meta": "Free · from The Trillion-Dollar Design Bet",
+        "take": "Sheppard calls the growth link correlational, so lead with the actions, not the numbers.",
+        "links": [
+          {
+            "title": "The Trillion-Dollar Design Bet",
+            "url": "https://businessvalueofdesign.org/",
+            "source": "Benedict Sheppard",
+            "anchor": "Benedict Sheppard's new report"
+          },
+          {
+            "title": "Big Tech needs to learn this design lesson from the dot-com bubble",
+            "url": "https://fastcompany.com/91657793/big-tech-needs-to-learn-this-design-lesson-from-the-dot-com-bubble",
+            "source": "Fast Company",
+            "anchor": "the growth link correlational"
+          }
+        ]
+      },
+      {
+        "kind": "brief",
+        "title": "focusgroup: one Tab stop for a whole toolbar",
+        "url": "https://chrome.dev/css-wrapped-2026/#focusgroup",
+        "intro": "A new HTML attribute gives toolbars, tabs and menus arrow-key navigation without custom script.",
+        "define": "focusgroup turns related controls into one Tab stop, with arrow keys moving between them.",
+        "examples_label": "Where to see it",
+        "examples": [
+          {
+            "name": "CSS Wrapped 2026",
+            "text": "Chrome lists it among this year's foundational UI components.",
+            "url": "https://chrome.dev/css-wrapped-2026/#focusgroup"
+          },
+          {
+            "name": "Adrian Roselli",
+            "text": "Test pages for six patterns, with cautions on menus.",
+            "url": "https://adrianroselli.com/2026/07/focusgroup-tests.html"
+          },
+          {
+            "name": "Open UI",
+            "text": "The explainer's patterns, from toolbar and tablist to menubar.",
+            "url": "https://open-ui.org/components/scoped-focusgroup.explainer"
+          }
+        ],
+        "tips": [
+          "Spec which controls share one Tab stop.",
+          "Say where focus returns: first item or last used.",
+          "Decide whether arrows wrap at the ends.",
+          "Keep site navigation as plain links, not a menu."
+        ],
+        "why": "Keyboard behaviour becomes a spec you hand over, not a script engineers guess at.",
+        "take": "It shipped in Chrome first, so ask for a fallback elsewhere (our advice).",
+        "links": [
+          {
+            "title": "CSS Wrapped 2026: focusgroup",
+            "url": "https://chrome.dev/css-wrapped-2026/#focusgroup",
+            "source": "Chrome for Developers",
+            "anchor": "A new HTML attribute"
+          },
+          {
+            "title": "Request for developer feedback: focusgroup",
+            "url": "https://developer.chrome.com/blog/focusgroup-rfc",
+            "source": "Chrome for Developers",
+            "anchor": "first item or last used"
+          },
+          {
+            "title": "Focusgroup tests",
+            "url": "https://adrianroselli.com/2026/07/focusgroup-tests.html",
+            "source": "Adrian Roselli",
+            "anchor": "plain links, not a menu"
+          }
+        ]
+      }
+    ]
+  }
+}

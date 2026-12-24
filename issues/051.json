@@ -1,0 +1,181 @@
+{
+  "issue": 51,
+  "date": "2026-12-24",
+  "title": "Chrome's full redesign slips to 2027, and Samsung Wallet goes glassy",
+  "dek": "Ownable AI recommendations, structured docs, Chrome and Samsung redesigns, Spotify's Wrapped, and when dogfooding is enough.",
+  "preheader": "Chrome's full refresh slips to 2027, Spotify's handmade Wrapped, and when dogfooding stops being enough.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/thu/thu_03.jpg",
+  "hero_alt": "A sticky note collecting reaction stamps, a big +1 landing like a sun",
+  "summary": "Chrome's [full settings and menu redesign slips to 2027](https://piunikaweb.com/2026/12/23/chrome-full-webui-design-refresh-delayed-2027/), while Samsung readies [a glassier Wallet app](https://www.sammyfans.com/2026/12/23/samsung-is-preparing-a-major-wallet-ui-overhaul-with-a-fresh-glass-like-design/). For AI products, Smashing offers [five checks that let people own a recommendation](https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/), and NN/g warns that [dogfooding can't replace user research](https://www.nngroup.com/articles/dogfooding/).",
+  "reads": [
+    {
+      "title": "Designing AI recommendations users can own",
+      "source": "Smashing Magazine · Victor Yocco",
+      "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "note": "Five checks, from source to rationale, so people can inspect and overrule an AI suggestion."
+    },
+    {
+      "title": "Structured design system documentation, for those who hate repetition",
+      "source": "zeroheight · PJ Onori",
+      "url": "https://zeroheight.com/blog/structured-design-system-documentation-for-those-who-hate-repetition/",
+      "note": "Write a rule once and reference it, so one edit updates every component page."
+    },
+    {
+      "title": "Chrome's full WebUI design refresh has been delayed to 2027",
+      "source": "PiunikaWeb · Sudhanshu K",
+      "url": "https://piunikaweb.com/2026/12/23/chrome-full-webui-design-refresh-delayed-2027/",
+      "note": "Settings and menus wait another year, and only the new three-dot menu has shipped."
+    },
+    {
+      "title": "Samsung is preparing a major Wallet redesign with a glass-like look",
+      "source": "SammyFans · Sheetal Malviya",
+      "url": "https://www.sammyfans.com/2026/12/23/samsung-is-preparing-a-major-wallet-ui-overhaul-with-a-fresh-glass-like-design/",
+      "note": "Frosted glass, a My Items section and an add button that skips switching tabs."
+    },
+    {
+      "title": "Every portfolio of 2026",
+      "source": "Case Study Club · Jan Haaland",
+      "url": "https://www.casestudy.club/issues/025/",
+      "note": "Twenty-four portfolios from this year, from screen recordings to one-line indexes, worth borrowing from."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Dogfooding isn't user research",
+      "channel": "NNgroup",
+      "id": "T-ad-Znh-9s",
+      "note": "Out today: why your team knows too much to stand in for users."
+    },
+    {
+      "title": "Figma for Edu: 3D transform and Motion holiday workshop",
+      "channel": "Figma",
+      "id": "JG8BFq1ERkw",
+      "note": "A hands-on run through Figma's new 3D transforms and Motion tools."
+    },
+    {
+      "title": "Framer, now in ChatGPT",
+      "channel": "Framer",
+      "id": "PEKf_SA48lg",
+      "note": "Framer's own walkthrough of building and publishing a live site inside ChatGPT."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "UX and AI in 2027: what to learn, what to skip",
+      "date": "2027-01-09",
+      "place": "Online",
+      "details": "Saturday · 11:00 am IST · UX Troupe",
+      "url": "https://www.meetup.com/uxtroupe/events/317920735/"
+    },
+    {
+      "name": "Into Design Systems: AI design online jam",
+      "date": "2027-01-19",
+      "place": "Online",
+      "details": "Tuesday · 11:30 pm IST · Into Design Systems · AI workflows and agentic design systems",
+      "url": "https://luma.com/ai-design-jam-jan"
+    },
+    {
+      "name": "Designers coffee and portfolio table",
+      "date": "2027-01-23",
+      "place": "Bengaluru",
+      "details": "Saturday · 11:00 am · UX Troupe · HSR Layout",
+      "url": "https://www.meetup.com/uxtroupe/events/317920746/"
+    }
+  ],
+  "edition": {
+    "case": {
+      "title": "Behind the handcrafted design of 2026 Wrapped",
+      "url": "https://spotifyselects.substack.com/p/behind-the-handcrafted-design-of-93b",
+      "studio": "Spotify Brand & Creative, design lead Ellen Pai",
+      "client": "Spotify",
+      "note": "Year twelve had to feel new, so artists interpreted the brief freely, around shapes that only form a globe together."
+    },
+    "learn": [
+      {
+        "kind": "people",
+        "title": "Joel Califa builds his portfolio like a product",
+        "url": "https://www.youtube.com/watch?v=oh9Wr8w1WWA",
+        "person": {
+          "name": "Joel Califa",
+          "role": "Former VP of Design at Heap and Unify",
+          "initials": "JC"
+        },
+        "intro": "Califa's new site poses as a SaaS product, to show proof of his work rather than a skills list.",
+        "steps": [
+          "Kill weak directions fast, since making is now cheap.",
+          "Keep an agents.md file so AI output stays on style.",
+          "Build small tools of your own to review and launch."
+        ],
+        "source_line": "From Dive Club with Ridd · our takeaways from the episode",
+        "take": "Version your style file like design tokens, so every new piece matches (our advice).",
+        "links": [
+          {
+            "title": "Joel Califa - My favorite design portfolio of the year",
+            "url": "https://www.youtube.com/watch?v=oh9Wr8w1WWA",
+            "source": "Dive Club",
+            "anchor": "poses as a SaaS product"
+          },
+          {
+            "title": "Joel Califa",
+            "url": "https://joelcalifa.com/",
+            "source": "joelcalifa.com",
+            "anchor": "Califa's new site"
+          },
+          {
+            "title": "Favorite portfolio of the year",
+            "url": "https://dive-club.beehiiv.com/p/favorite-portfolio-of-the-year",
+            "source": "Dive Club newsletter",
+            "anchor": "an agents.md file"
+          }
+        ]
+      },
+      {
+        "kind": "decision",
+        "title": "Dogfood it, or test with real users?",
+        "url": "https://www.nngroup.com/articles/dogfooding/",
+        "intro": "NN/g's Therese Fessenden says internal use catches breakage but can't show what users understand.",
+        "columns": [
+          {
+            "label": "Dogfood when",
+            "items": [
+              "You need to know if it works or breaks",
+              "AI answers need many eyes across contexts",
+              "You want obvious gaps found fast"
+            ]
+          },
+          {
+            "label": "Test with users when",
+            "items": [
+              "The question is whether people understand it",
+              "Success depends on jargon or the data model",
+              "You need to see real goals and context"
+            ]
+          }
+        ],
+        "examples": [
+          {
+            "name": "Microsoft, 1988",
+            "text": "A manager's memo pushed staff onto internal builds and gave the practice its name.",
+            "url": "https://www.nngroup.com/articles/dogfooding/"
+          }
+        ],
+        "rule": "If only your team has tried it, you have opinions, not findings.",
+        "take": "Read employee struggles as a ceiling: if they stumble, users will stumble more.",
+        "links": [
+          {
+            "title": "Dogfooding vs. QA vs. user research",
+            "url": "https://www.nngroup.com/articles/dogfooding/",
+            "source": "Nielsen Norman Group",
+            "anchor": "internal use catches breakage"
+          },
+          {
+            "title": "Dogfooding isn't user research",
+            "url": "https://www.youtube.com/watch?v=T-ad-Znh-9s",
+            "source": "NNgroup on YouTube",
+            "anchor": "users will stumble more"
+          }
+        ]
+      }
+    ]
+  }
+}

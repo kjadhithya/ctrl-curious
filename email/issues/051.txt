@@ -1,0 +1,35 @@
+Ctrl+Curious · Case study edition · Thursday, 24 December 2026 · Issue 051
+View online: https://ctrl-curious.vercel.app/issues/051
+
+Today, in brief
+Chrome's full settings and menu redesign slips to 2027 (https://piunikaweb.com/2026/12/23/chrome-full-webui-design-refresh-delayed-2027/), while Samsung readies a glassier Wallet app (https://www.sammyfans.com/2026/12/23/samsung-is-preparing-a-major-wallet-ui-overhaul-with-a-fresh-glass-like-design/). For AI products, Smashing offers five checks that let people own a recommendation (https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/), and NN/g warns that dogfooding can't replace user research (https://www.nngroup.com/articles/dogfooding/).
+
+Read
+Designing AI recommendations users can own: https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/
+Structured design system documentation, for those who hate repetition: https://zeroheight.com/blog/structured-design-system-documentation-for-those-who-hate-repetition/
+Chrome's full WebUI design refresh has been delayed to 2027: https://piunikaweb.com/2026/12/23/chrome-full-webui-design-refresh-delayed-2027/
+Samsung is preparing a major Wallet redesign with a glass-like look: https://www.sammyfans.com/2026/12/23/samsung-is-preparing-a-major-wallet-ui-overhaul-with-a-fresh-glass-like-design/
+Every portfolio of 2026: https://www.casestudy.club/issues/025/
+
+How they work
+Joel Califa builds his portfolio like a product: https://www.youtube.com/watch?v=oh9Wr8w1WWA
+
+Decision toolkit
+Dogfood it, or test with real users?: https://www.nngroup.com/articles/dogfooding/
+
+Case study
+Behind the handcrafted design of 2026 Wrapped: https://spotifyselects.substack.com/p/behind-the-handcrafted-design-of-93b
+
+Watch
+Dogfooding isn't user research: https://www.youtube.com/watch?v=T-ad-Znh-9s
+Figma for Edu: 3D transform and Motion holiday workshop: https://www.youtube.com/watch?v=JG8BFq1ERkw
+Framer, now in ChatGPT: https://www.youtube.com/watch?v=PEKf_SA48lg
+
+Meet up
+UX and AI in 2027: what to learn, what to skip (2027-01-09): https://www.meetup.com/uxtroupe/events/317920735/
+Into Design Systems: AI design online jam (2027-01-19): https://luma.com/ai-design-jam-jan
+Designers coffee and portfolio table (2027-01-23): https://www.meetup.com/uxtroupe/events/317920746/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

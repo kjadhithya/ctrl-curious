@@ -1,0 +1,34 @@
+Ctrl+Curious · Weekend edition · Friday, 25 December 2026 · Issue 052
+View online: https://ctrl-curious.vercel.app/issues/052
+
+Today, in brief
+Google's Android Auto redesign (https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/) puts Maps edge to edge under floating controls, while silent AI edits in design tools (https://kesq.com/money/cnn-business-consumer/2026/12/22/ai-is-altering-human-made-designs-and-its-making-people-mad/) are angering customers. UXmatters maps how to repair trust after an AI mistake (https://www.uxmatters.com/mt/archives/2026/12/after-the-mistake-designing-trust-repair-in-ai-products.php), and a new Hatch talk argues most designers shouldn't be builders (https://www.youtube.com/watch?v=6YX5ngjW6Ok).
+
+Read
+I tried the new Android Auto redesign, and you should too: https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/
+AI is altering human-made designs, and it's making people mad: https://kesq.com/money/cnn-business-consumer/2026/12/22/ai-is-altering-human-made-designs-and-its-making-people-mad/
+After the mistake: designing trust repair in AI products: https://www.uxmatters.com/mt/archives/2026/12/after-the-mistake-designing-trust-repair-in-ai-products.php
+What app audits reveal about where UX decisions quietly get overridden: https://www.uxmatters.com/mt/archives/2026/12/what-app-audits-reveal-about-where-ux-decisions-quietly-get-overridden.php
+The year in review: the biggest design news in 2026: https://weandthecolor.com/the-year-in-review-the-biggest-design-news-in-2026/214007
+
+Power-up
+superdesign makes your coding agent settle a design direction before it builds: https://github.com/superdesigndev/superdesign-skill
+
+Inspiration shelf
+A Basel city brand whose B follows the bend of the Rhine, with posters and a custom sans (Made Identity, with Optimo, for the city of Basel): https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/
+Now Playing cover art that runs full bleed behind the controls, shrinking back with a tap (YouTube Music 9.51): https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/
+Link previews that show a screenshot of the published version, never unpublished edits (Lovable): https://releases.fru.dev/releases/lovable-2026-12-23-link-previews-show-the-version-you-published
+
+Weekend watchlist
+Designing for neurodiversity: neuro-inclusive form patterns: https://www.youtube.com/watch?v=SfyTX9YHFNU
+Fireside chat with Carl Pei and Karri Saarinen | Orbit (by Linear): https://www.youtube.com/watch?v=Su4UWYGBe5M
+Why most designers should not be builders: https://www.youtube.com/watch?v=6YX5ngjW6Ok
+Spline 2.5 full tour: rendering, camera, video and AI agents: https://www.youtube.com/watch?v=0xmwZrwR61o
+Turn sketches and low-res logos into clean vectors in Illustrator: https://www.youtube.com/watch?v=Izyt0UyiOIk
+
+Meet up
+UX for AI SDLC masterclass (2026-12-26): https://www.meetup.com/xperiencenowbangalore/events/317721882/
+
+That's all for today. Stay curious.
+
+Unsubscribe: https://ctrl-curious.vercel.app/unsubscribe

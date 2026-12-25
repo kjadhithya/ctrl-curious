@@ -1,0 +1,142 @@
+{
+  "issue": 52,
+  "date": "2026-12-25",
+  "title": "Android Auto's redesign puts Maps edge to edge, and silent AI edits backfire",
+  "dek": "Android Auto and YouTube Music redesigns, AI trust repair, five weekend videos and a design skill for agents.",
+  "preheader": "Android Auto goes edge to edge, silent AI edits anger customers, and five talks for the long weekend.",
+  "hero": "https://ctrl-curious.vercel.app/assets/email/days2/fri/fri_01.jpg",
+  "hero_alt": "A pixel laptop closing for the weekend, a mug and a plant beside it",
+  "summary": "Google's [Android Auto redesign](https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/) puts Maps edge to edge under floating controls, while [silent AI edits in design tools](https://kesq.com/money/cnn-business-consumer/2026/12/22/ai-is-altering-human-made-designs-and-its-making-people-mad/) are angering customers. UXmatters maps [how to repair trust after an AI mistake](https://www.uxmatters.com/mt/archives/2026/12/after-the-mistake-designing-trust-repair-in-ai-products.php), and a new Hatch talk argues [most designers shouldn't be builders](https://www.youtube.com/watch?v=6YX5ngjW6Ok).",
+  "reads": [
+    {
+      "title": "I tried the new Android Auto redesign, and you should too",
+      "source": "Android Authority · Tushar Mehta",
+      "url": "https://www.androidauthority.com/i-tested-new-android-auto-beta-redesign-3748738/",
+      "note": "Maps fills the screen, cards stack vertically and the taskbar now floats."
+    },
+    {
+      "title": "AI is altering human-made designs, and it's making people mad",
+      "source": "CNN · T.M. Brown",
+      "url": "https://kesq.com/money/cnn-business-consumer/2026/12/22/ai-is-altering-human-made-designs-and-its-making-people-mad/",
+      "note": "Undisclosed generative edits break trust, and a privacy-policy footnote isn't consent."
+    },
+    {
+      "title": "After the mistake: designing trust repair in AI products",
+      "source": "UXmatters · Sibanu Bora",
+      "url": "https://www.uxmatters.com/mt/archives/2026/12/after-the-mistake-designing-trust-repair-in-ai-products.php",
+      "note": "Name the failure, hand back control and narrow the promise, rather than apologising."
+    },
+    {
+      "title": "What app audits reveal about where UX decisions quietly get overridden",
+      "source": "UXmatters · Daniel Haiem",
+      "url": "https://www.uxmatters.com/mt/archives/2026/12/what-app-audits-reveal-about-where-ux-decisions-quietly-get-overridden.php",
+      "note": "Walk the unhappy paths and compare live step counts with your design file."
+    },
+    {
+      "title": "The year in review: the biggest design news in 2026",
+      "source": "We and the Color · Dirk Petzold",
+      "url": "https://weandthecolor.com/the-year-in-review-the-biggest-design-news-in-2026/214007",
+      "note": "A year defined by proving human authorship and controlling AI in the tools."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Designing for neurodiversity: neuro-inclusive form patterns",
+      "channel": "Into Design Systems",
+      "id": "SfyTX9YHFNU",
+      "note": "A long, practical session on form patterns that work for neurodivergent people."
+    },
+    {
+      "title": "Fireside chat with Carl Pei and Karri Saarinen | Orbit (by Linear)",
+      "channel": "Linear",
+      "id": "Su4UWYGBe5M",
+      "note": "Nothing's founder and Linear's designer CEO, fresh from Linear's Orbit event."
+    },
+    {
+      "title": "Why most designers should not be builders",
+      "channel": "Hatch Conference",
+      "id": "6YX5ngjW6Ok",
+      "note": "Just posted: a counterpoint to the push for every designer to ship code."
+    },
+    {
+      "title": "Spline 2.5 full tour: rendering, camera, video and AI agents",
+      "channel": "Spline",
+      "id": "0xmwZrwR61o",
+      "note": "Spline's own walkthrough of 2.5, from path tracing to agent workflows."
+    },
+    {
+      "title": "Turn sketches and low-res logos into clean vectors in Illustrator",
+      "channel": "Adobe Creative Cloud",
+      "id": "Izyt0UyiOIk",
+      "note": "A quick, light how-to for rescuing blurry logos as clean vectors."
+    }
+  ],
+  "meetups": [
+    {
+      "name": "UX for AI SDLC masterclass",
+      "date": "2026-12-26",
+      "place": "Online",
+      "details": "Saturday · 3:00 pm IST · UX for AI Bengaluru · free, 90 minutes",
+      "url": "https://www.meetup.com/xperiencenowbangalore/events/317721882/"
+    }
+  ],
+  "edition": {
+    "shelf": [
+      {
+        "title": "A Basel city brand whose B follows the bend of the Rhine, with posters and a custom sans",
+        "credit": "Made Identity, with Optimo, for the city of Basel",
+        "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/"
+      },
+      {
+        "title": "Now Playing cover art that runs full bleed behind the controls, shrinking back with a tap",
+        "credit": "YouTube Music 9.51",
+        "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/"
+      },
+      {
+        "title": "Link previews that show a screenshot of the published version, never unpublished edits",
+        "credit": "Lovable",
+        "url": "https://releases.fru.dev/releases/lovable-2026-12-23-link-previews-show-the-version-you-published"
+      }
+    ],
+    "learn": [
+      {
+        "kind": "install",
+        "title": "superdesign makes your coding agent settle a design direction before it builds",
+        "url": "https://github.com/superdesigndev/superdesign-skill",
+        "intro": "superdesign is a free design skill for Claude Code, Cursor and other coding agents.",
+        "skill": {
+          "name": "superdesign",
+          "by": "Superdesign",
+          "cost": "Free, MIT licence"
+        },
+        "changes": [
+          "Finds a design direction before writing UI.",
+          "Sets up a design system for the project.",
+          "Generates and iterates screens, slides and graphics."
+        ],
+        "install": [
+          {
+            "where": "Claude Code",
+            "how": "Add the maker's plugin marketplace, then install the plugin.",
+            "code": "/plugin marketplace add superdesigndev/superdesign-skill\n/plugin install superdesign@superdesign"
+          },
+          {
+            "where": "Cursor and other agents",
+            "how": "Run the maker's install command in your project.",
+            "code": "npx skills add superdesigndev/superdesign-skill"
+          }
+        ],
+        "try": "Ask it to redesign a settings page so it stops looking like default AI output.",
+        "take": "It drives the superdesign CLI, which needs a superdesign.dev login.",
+        "links": [
+          {
+            "title": "superdesign-skill on GitHub",
+            "url": "https://github.com/superdesigndev/superdesign-skill",
+            "source": "GitHub",
+            "anchor": "a free design skill"
+          }
+        ]
+      }
+    ]
+  }
+}
